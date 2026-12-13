@@ -5,7 +5,10 @@ A focused study site for two Principles of Management chapters:
 - **Chapter 11 — Designing Organizational Structure**
 - **Chapter 18 — Monitoring and Controlling**
 
-The interface is written in **Egyptian Arabic**. The questions, essay prompts, rubrics, sample answers, and keywords are in **English**. Every true/false explanation is given twice: once in English and once in Egyptian Arabic.
+The interface can be switched between **Egyptian Arabic** and **English** from the language button in the top bar. The choice is saved in the browser, and the page flips between RTL and LTR with matching fonts. The questions, essay prompts, rubrics, sample answers, and keywords stay in **English**.
+
+- **Arabic mode** shows every true/false explanation twice: English first, then Egyptian Arabic. Keywords include Arabic glosses.
+- **English mode** uses an all-English interface and shows the English explanation only.
 
 ## Question bank
 
@@ -36,8 +39,9 @@ The interface is written in **Egyptian Arabic**. The questions, essay prompts, r
 - **Exam mode** hides feedback until the chapter is finished.
 - **Guided self-assessment** for essays: tick the rubric points your answer actually covers, get partial credit, then compare with the sample answer and keywords.
 - Results screen with a score ring, true/false review, essay review, sample answers, and keywords.
+- **Language switch** (Arabic/English), RTL/LTR layout, and language-specific typography, saved in the browser.
 - Dark and light themes saved in the browser.
-- Progress saved under the `management-review-v3` localStorage key.
+- Progress and language saved under the `management-review-v3` localStorage key.
 - Keyboard shortcuts: `1`/`T` for true, `2`/`F` for false, arrow keys to navigate.
 
 The score is calculated over **all** questions in the chapter. Unanswered statements and unscored essays count as zero, and the results message says so.
@@ -46,9 +50,9 @@ The score is calculated over **all** questions in the chapter. Unanswered statem
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Page shell and Arabic interface copy |
-| `styles.css` | Design, RTL layout, themes, responsive rules |
-| `app.js` | Quiz flow, scoring, review, theme, and storage |
+| `index.html` | Page shell and translatable interface copy |
+| `styles.css` | Design, RTL/LTR layout, themes, responsive rules |
+| `app.js` | Quiz flow, bilingual UI copy, scoring, review, theme, and storage |
 | `questions.js` | The 84-question bilingual explanation bank |
 
 Open `index.html` directly, or serve the folder with any static server.

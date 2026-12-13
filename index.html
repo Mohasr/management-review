@@ -10,20 +10,21 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
   <div class="page-glow" aria-hidden="true"></div>
 
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="#home" aria-label="الصفحة الرئيسية للمراجعة">
+      <a class="brand" href="#home" data-i18n-aria="brand.aria" aria-label="الصفحة الرئيسية للمراجعة">
         <span class="brand-mark">M</span>
-        <span class="brand-text"><b>Management</b><small>مراجعة الفصول</small></span>
+        <span class="brand-text"><b>Management</b><small data-i18n="brand.sub">مراجعة الفصول</small></span>
       </a>
       <div class="top-actions">
-        <span class="stat-pill" id="global-progress" dir="ltr" title="عدد الأسئلة اللي جاوبتها في الفصلين">0 / 84</span>
-        <button class="icon-button" id="theme-button" type="button" title="غيّر الثيم" aria-label="غيّر الثيم">
+        <span class="stat-pill" id="global-progress" dir="ltr" data-i18n-title="progress.title" title="عدد الأسئلة اللي جاوبتها في الفصلين">0 / 84</span>
+        <button class="lang-button" id="lang-button" type="button" dir="ltr" data-i18n-title="lang.title" title="غيّر لغة الموقع" aria-label="غيّر لغة الموقع">EN</button>
+        <button class="icon-button" id="theme-button" type="button" data-i18n-title="theme.title" data-i18n-aria="theme.title" title="غيّر الثيم" aria-label="غيّر الثيم">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
         </button>
       </div>
@@ -34,27 +35,27 @@
     <section id="home-view" class="view">
       <div class="hero">
         <div class="hero-copy">
-          <p class="eyebrow"><span></span>مبادئ الإدارة · Principles of Management</p>
-          <h1>رتّب الشغل.<br><em>وقِيس</em> النتيجة.</h1>
-          <p class="lede">فصلين في مراجعة واحدة مركّزة. جاوب True / False واكتب إجابات قصيرة بالإنجليزي، قيّم نفسك بالـrubric، وافهم كل إجابة بشرح إنجليزي ومصري.</p>
+          <p class="eyebrow"><span></span><b data-i18n="hero.eyebrow">مبادئ الإدارة · Principles of Management</b></p>
+          <h1 data-i18n-html="hero.title">رتّب الشغل.<br><em>وقِيس</em> النتيجة.</h1>
+          <p class="lede" data-i18n="hero.lede">فصلين في مراجعة واحدة مركّزة. جاوب True / False واكتب إجابات قصيرة بالإنجليزي، قيّم نفسك بالـrubric، وافهم كل إجابة بشرح إنجليزي ومصري.</p>
           <div class="hero-facts">
-            <span><b id="fact-tf">64</b> سؤال True / False</span>
-            <span><b id="fact-essay">20</b> مقال قصير</span>
-            <span><b id="fact-chapters">2</b> فصول</span>
+            <span><b id="fact-tf">64</b> <span data-i18n="hero.factTf">سؤال True / False</span></span>
+            <span><b id="fact-essay">20</b> <span data-i18n="hero.factEssay">مقال قصير</span></span>
+            <span><b id="fact-chapters">2</b> <span data-i18n="hero.factChapters">فصول</span></span>
           </div>
         </div>
         <div class="hero-side">
           <div class="ring" id="hero-ring" style="--p:0">
-            <div class="ring-inner"><b id="hero-percent">0%</b><small>خلصت</small></div>
+            <div class="ring-inner"><b id="hero-percent">0%</b><small data-i18n="hero.done">خلصت</small></div>
           </div>
-          <p class="ring-caption" id="hero-caption">يلا نبدأ</p>
+          <p class="ring-caption" id="hero-caption" data-i18n="hero.start">يلا نبدأ</p>
         </div>
       </div>
 
       <div class="section-heading">
         <div>
-          <p class="eyebrow"><span></span>اختار الفصل</p>
-          <h2>تبدأ منين؟</h2>
+          <p class="eyebrow"><span></span><b data-i18n="home.kicker">اختار الفصل</b></p>
+          <h2 data-i18n="home.title">تبدأ منين؟</h2>
         </div>
         <span class="progress-total" id="overall-progress">0 من 84 متجاوب</span>
       </div>
@@ -63,30 +64,30 @@
 
       <section class="how" aria-labelledby="how-title">
         <div class="how-intro">
-          <p class="eyebrow"><span></span>إزاي الموقع شغال؟</p>
-          <h2 id="how-title">ذاكر، اتأكد، راجع.</h2>
-          <p>وضع التدريب بيوريك الشرح أول ما تجاوب. وضع الامتحان بيخفي التغذية الراجعة لحد ما تخلّص، علشان تختبر نفسك بصدق.</p>
+          <p class="eyebrow"><span></span><b data-i18n="how.kicker">إزاي الموقع شغال؟</b></p>
+          <h2 id="how-title" data-i18n="how.title">ذاكر، اتأكد، راجع.</h2>
+          <p data-i18n="how.intro">وضع التدريب بيوريك الشرح أول ما تجاوب. وضع الامتحان بيخفي التغذية الراجعة لحد ما تخلّص، علشان تختبر نفسك بصدق.</p>
         </div>
         <div class="how-grid">
           <article class="how-card">
             <span class="how-number">01</span>
-            <h3>جاوب</h3>
-            <p>اختار True أو False، أو اكتب إجابة قصيرة بالإنجليزي بكلماتك. كل إجابة بتتحفظ في المتصفح.</p>
+            <h3 data-i18n="how.step1.title">جاوب</h3>
+            <p data-i18n="how.step1.text">اختار True أو False، أو اكتب إجابة قصيرة بالإنجليزي بكلماتك. كل إجابة بتتحفظ في المتصفح.</p>
           </article>
           <article class="how-card">
             <span class="how-number">02</span>
-            <h3>اتأكد</h3>
-            <p>كل سؤال True / False ليه إجابة صح وشرح إنجليزي ومصري تقدر تقراه على طول.</p>
+            <h3 data-i18n="how.step2.title">اتأكد</h3>
+            <p data-i18n="how.step2.text">كل سؤال True / False ليه إجابة صح وشرح إنجليزي ومصري تقدر تقراه على طول.</p>
           </article>
           <article class="how-card">
             <span class="how-number">03</span>
-            <h3>راجع</h3>
-            <p>المقالات بتتقيّم بنقاط واضحة وإجابة نموذجية وقسم Keywords، والنتيجة بتجمع كل اللي فاتك.</p>
+            <h3 data-i18n="how.step3.title">راجع</h3>
+            <p data-i18n="how.step3.text">المقالات بتتقيّم بنقاط واضحة وإجابة نموذجية وقسم Keywords، والنتيجة بتجمع كل اللي فاتك.</p>
           </article>
         </div>
       </section>
 
-      <footer class="source-note">
+      <footer class="source-note" data-i18n="footer.note">
         مبني على مادة الفصل 11 والفصل 18 (السلايدات والملخصات المصورة). المقالات بتتقيّم ذاتيًا بالـrubric، مش تصحيح آلي.
       </footer>
     </section>
@@ -95,7 +96,7 @@
       <div class="quiz-head">
         <button class="back-link" id="back-button" type="button">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
-          كل الفصول
+          <span data-i18n="quiz.back">كل الفصول</span>
         </button>
         <div class="quiz-title">
           <p class="eyebrow" id="quiz-kicker"></p>
@@ -103,19 +104,19 @@
         </div>
         <button class="ghost-button" id="restart-button" type="button">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 1 1-2.6-5.9M20 4v4h-4"/></svg>
-          ابدأ من جديد
+          <span data-i18n="quiz.restart">ابدأ من جديد</span>
         </button>
       </div>
 
       <div class="quiz-toolbar">
-        <div class="segmented" id="mode-switch" role="tablist" aria-label="نوع السؤال">
+        <div class="segmented" id="mode-switch" role="tablist" data-i18n-aria="quiz.modeAria" aria-label="نوع السؤال">
           <button type="button" data-mode="tf" role="tab">True / False</button>
-          <button type="button" data-mode="essay" role="tab">مقال قصير</button>
+          <button type="button" data-mode="essay" role="tab" data-i18n="quiz.modeEssay">مقال قصير</button>
         </div>
         <label class="switch" id="exam-switch">
           <input type="checkbox" id="exam-mode">
           <span class="switch-track" aria-hidden="true"></span>
-          <span>وضع الامتحان</span>
+          <span data-i18n="quiz.exam">وضع الامتحان</span>
         </label>
       </div>
 
@@ -123,21 +124,21 @@
         <span id="question-counter"></span>
         <span id="score-counter"></span>
       </div>
-      <div class="progress-track" role="progressbar" aria-label="الأسئلة اللي اتجاوبت في القسم"><i id="progress-fill"></i></div>
+      <div class="progress-track" role="progressbar" data-i18n-aria="quiz.progressAria" aria-label="الأسئلة اللي اتجاوبت في القسم"><i id="progress-fill"></i></div>
 
       <article class="question-card" id="question-card"></article>
 
       <div class="quiz-nav">
-        <button class="secondary-button" id="prev-button" type="button">السابق →</button>
-        <span class="key-hint" id="key-hint">دوس 1 للصح أو 2 للغلط</span>
-        <button class="primary-button" id="next-button" type="button">التالي ←</button>
+        <button class="secondary-button" id="prev-button" type="button" data-i18n="quiz.prev">السابق →</button>
+        <span class="key-hint" id="key-hint" data-i18n="quiz.keyTf">دوس 1 للصح أو 2 للغلط</span>
+        <button class="primary-button" id="next-button" type="button" data-i18n="quiz.next">التالي ←</button>
       </div>
     </section>
 
     <section id="results-view" class="view hidden"></section>
   </main>
 
-  <script src="questions.js?v=6"></script>
-  <script src="app.js?v=6"></script>
+  <script src="questions.js?v=9"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>
