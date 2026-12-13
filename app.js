@@ -1,112 +1,654 @@
 (() => {
-  const I18N = {
-    arz: { dir: "rtl", brandSub: "مراجعة تفاعلية", eyebrow: "PRINCIPLES OF MANAGEMENT", heroTitle: "راجعها واحدة واحدة.", heroCopy: "اختار الشابتر، حل، وشوف النقط اللي محتاجة مراجعة.", chaptersLabel: "سؤال مراجعة", truefalse: "صح / غلط", shortessay: "Essay قصير", choose: "اختار نقطة البداية", chapters: "الفصول", essayTitle: "الـEssay بيتصحح إزاي؟", essayTip: "تصحيح ذاتي استرشادي بمعايير واضحة ونقط جزئية. علّم على الفكرة اللي كتبتها، وبعدها قارن إجابتك بالنموذج. مش تصحيح آلي للمعنى.", source: "الملفات فيها شرح مش بنك أسئلة رسمي؛ الأسئلة هنا متصاغة من محتوى Chapter 11 و18.", setupKicker: "قبل ما تبدأ", setupTitle: "ظبّط المراجعة على مزاجك", setupCopy: "اختار لغة الواجهة والمظهر. تقدر تغيّرهم في أي وقت.", language: "لغة الواجهة", appearance: "المظهر", dark: "داكن", light: "فاتح", start: "يلا نبدأ", back: "الفصول", restart: "إعادة", tf: "صح / غلط", essay: "Essay قصير", exam: "وضع الامتحان", question: "سؤال", of: "من", score: "الدرجة", next: "التالي", previous: "السابق", submit: "احسب الدرجة وافتح النموذج", yourAnswer: "اكتب إجابتك هنا (للتصحيح الذاتي)", rubric: "قيّم إجابتك على النقاط دي", points: "درجات", correct: "صح", incorrect: "غلط", why: "التوضيح", examSaved: "إجابتك اتسجلت. كمّل، والإجابات هتظهرلك في النتيجة.", scored: "درجتك", model: "إجابة استرشادية", result: "نتيجة المحاولة", finish: "النتيجة", completed: "ممتاز، خلصت كل أسئلة الجزء ده.", restartAsk: "نبدأ المحاولة من الأول؟ إجابات المحاولة الحالية هتتمسح.", chooseQuestion: "اختار: صح ولا غلط؟", essayInstruction: "اكتب أفكارك الأول، وبعدها علّم على عناصر الـrubric اللي ظهرت فعلًا في إجابتك.", progress: "اتحل", questions: "سؤال", items: "نقطة", empty: "لسه مفيش إجابات", reset: "ابدأ من جديد", examResult: "راجع إجاباتك بعد ما خلصت وضع الامتحان.", typeTf: "صح / غلط", typeEssay: "Essay قصير", saved: "إجابتك محفوظة في المتصفح ده.", noText: "اكتب إجابتك الأول عشان تقدر تقيّمها.", home: "الرئيسية", all: "كل الأسئلة" },
-    ar: { dir: "rtl", brandSub: "مراجعة تفاعلية", eyebrow: "مبادئ الإدارة", heroTitle: "راجع المنهج خطوة بخطوة.", heroCopy: "اختر الفصل، أجب عن الأسئلة، وحدد النقاط التي تحتاج إلى مراجعة.", chaptersLabel: "سؤال مراجعة", truefalse: "صح / خطأ", shortessay: "Short Essay", choose: "ابدأ من هنا", chapters: "الفصول", essayTitle: "كيف تُقيّم الإجابة المقالية؟", essayTip: "تقييم ذاتي استرشادي بمعايير ونقاط واضحة، وليس تصحيحًا آليًا للمعنى. اختر الأفكار التي تناولتها ثم قارن إجابتك بالنموذج.", source: "الملفات تحتوي على شرح لا بنك أسئلة رسمي؛ الأسئلة مصاغة من محتوى الفصلين 11 و18.", setupKicker: "قبل البدء", setupTitle: "اضبط تجربة المراجعة", setupCopy: "اختر لغة الواجهة والمظهر. يمكنك تغييرهما في أي وقت.", language: "لغة الواجهة", appearance: "المظهر", dark: "داكن", light: "فاتح", start: "ابدأ", back: "الفصول", restart: "إعادة المحاولة", tf: "صح / خطأ", essay: "Short Essay", exam: "وضع الامتحان", question: "سؤال", of: "من", score: "الدرجة", next: "التالي", previous: "السابق", submit: "احسب الدرجة وافتح النموذج", yourAnswer: "اكتب إجابتك هنا للتقييم الذاتي", rubric: "قيّم إجابتك وفق النقاط التالية", points: "درجات", correct: "إجابة صحيحة", incorrect: "إجابة خاطئة", why: "التوضيح", examSaved: "تم تسجيل إجابتك. ستظهر الإجابات بعد إنهاء المحاولة.", scored: "درجتك", model: "إجابة استرشادية", result: "نتيجة المحاولة", finish: "النتيجة", completed: "أحسنت، أكملت أسئلة هذا الجزء.", restartAsk: "هل تريد بدء المحاولة من جديد؟ ستمسح إجابات المحاولة الحالية.", chooseQuestion: "اختر: صح أم خطأ؟", essayInstruction: "اكتب أفكارك أولًا، ثم اختر عناصر المعيار التي تناولتها بالفعل.", progress: "تم الحل", questions: "سؤال", items: "نقطة", empty: "لم تُسجل إجابات بعد", reset: "ابدأ من جديد", examResult: "راجع إجاباتك بعد إنهاء وضع الامتحان.", typeTf: "صح / خطأ", typeEssay: "Short Essay", saved: "إجابتك محفوظة في هذا المتصفح.", noText: "اكتب إجابتك أولًا لتقييمها.", home: "الرئيسية", all: "كل الأسئلة" },
-    en: { dir: "ltr", brandSub: "Interactive review", eyebrow: "PRINCIPLES OF MANAGEMENT", heroTitle: "Review it one chapter at a time.", heroCopy: "Choose a chapter, answer questions, and spot what needs another look.", chaptersLabel: "questions", truefalse: "True / False", shortessay: "Short Essay", choose: "CHOOSE A STARTING POINT", chapters: "Chapters", essayTitle: "How are essays graded?", essayTip: "Self-assessment with a clear rubric and partial credit. Mark the ideas you covered, then compare your answer with the sample. This does not automatically grade meaning.", source: "The files contain lesson notes, not an official question bank. Questions are based on Chapters 11 and 18.", setupKicker: "BEFORE YOU START", setupTitle: "Set up your review", setupCopy: "Choose an interface language and theme. You can change these anytime.", language: "Interface language", appearance: "Appearance", dark: "Dark", light: "Light", start: "Start reviewing", back: "Chapters", restart: "Restart", tf: "True / False", essay: "Short Essay", exam: "Exam mode", question: "Question", of: "of", score: "Score", next: "Next", previous: "Previous", submit: "Score and reveal sample", yourAnswer: "Write your answer here for self-review", rubric: "Check the ideas your answer covers", points: "pts", correct: "Correct", incorrect: "Incorrect", why: "Why", examSaved: "Answer recorded. Your answers will be revealed with the results.", scored: "Your score", model: "Sample answer", result: "Attempt results", finish: "Results", completed: "Well done. You finished this section.", restartAsk: "Start this attempt over? Current answers will be cleared.", chooseQuestion: "Choose: true or false?", essayInstruction: "Draft your ideas first, then select the rubric points you actually addressed.", progress: "answered", questions: "questions", items: "items", empty: "No answers yet", reset: "Start over", examResult: "Review your answers after finishing exam mode.", typeTf: "True / False", typeEssay: "Short Essay", saved: "Your progress is saved in this browser.", noText: "Write your response before scoring it.", home: "Home", all: "All questions" }
-  };
+  "use strict";
+
+  const CHAPTERS = window.MANAGEMENT_QUIZ || [];
+  const STORE_KEY = "management-review-v3";
   const $ = (id) => document.getElementById(id);
-  const data = window.MANAGEMENT_QUIZ;
-  const storeKey = "management-review-v1";
-  let saved = {};
-  try { saved = JSON.parse(localStorage.getItem(storeKey) || "{}"); } catch (_) { saved = {}; }
-  const state = { lang: saved.lang || "arz", theme: saved.theme || "dark", chapter: null, mode: "tf", index: 0, exam: false, finished: false, responses: saved.responses || {} };
-  const t = (key) => I18N[state.lang][key];
-  const qKey = (chapter, mode, index) => `${chapter.id}:${mode}:${index}`;
-  const persist = () => { localStorage.setItem(storeKey, JSON.stringify({ lang: state.lang, theme: state.theme, responses: state.responses })); updateOverall(); };
-  const esc = (s) => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const questions = () => state.chapter ? state.chapter[state.mode] : [];
-  const response = () => state.responses[qKey(state.chapter, state.mode, state.index)];
+  const esc = (value) => String(value).replace(/[&<>"']/g, (ch) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  }[ch]));
 
-  function applyPrefs() {
-    document.body.dataset.lang = state.lang;
-    document.body.dataset.theme = state.theme;
-    document.documentElement.lang = state.lang === "en" ? "en" : "ar";
-    document.documentElement.dir = I18N[state.lang].dir;
-    const m = I18N[state.lang];
-    $("brand-sub").textContent = m.brandSub; $("hero-eyebrow").textContent = m.eyebrow; $("hero-title").textContent = m.heroTitle; $("hero-copy").textContent = m.heroCopy;
-    $("chapters-label").textContent = m.chaptersLabel; $("truefalse-label").textContent = m.truefalse; $("shortessay-label").textContent = m.shortessay; $("choose-label").textContent = m.choose; $("chapters-title").textContent = m.chapters; $("essay-tip-title").textContent = m.essayTitle; $("essay-tip").textContent = m.essayTip; $("source-note").textContent = m.source;
-    $("setup-kicker").textContent = m.setupKicker; $("setup-title").textContent = m.setupTitle; $("setup-copy").textContent = m.setupCopy; $("language-label").textContent = m.language; $("appearance-label").textContent = m.appearance; $("dark-choice").textContent = m.dark; $("light-choice").textContent = m.light; $("setup-start").firstChild.textContent = `${m.start} `;
-    $("language-select").value = state.lang; document.querySelectorAll("[data-theme-choice]").forEach(b => b.classList.toggle("active", b.dataset.themeChoice === state.theme));
-    $("theme-button").textContent = state.theme === "dark" ? "☼" : "☾";
-    renderHome(); if (state.chapter) renderQuiz();
+  const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg>';
+  const CROSS = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+  const LOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>';
+  const SUN = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>';
+  const MOON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8.2 8.2 0 1 0 10.5 10.5Z"/></svg>';
+
+  const ICONS = {
+    structure: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2.8" width="6" height="5" rx="1.6"/><rect x="2.5" y="16.2" width="6" height="5" rx="1.6"/><rect x="15.5" y="16.2" width="6" height="5" rx="1.6"/><path d="M12 7.8v4.2M5.5 16.2V12h13v4.2"/></svg>',
+    control: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="m7 15 4-5 3 3 5-7"/><circle cx="19" cy="6" r="1.4"/></svg>'
+  };
+
+  let stored = {};
+  try {
+    stored = JSON.parse(localStorage.getItem(STORE_KEY) || "{}") || {};
+  } catch (error) {
+    stored = {};
   }
-  function chapterDone(c) { return ["tf", "essay"].reduce((n, mode) => n + c[mode].filter((_, i) => { const r = state.responses[`${c.id}:${mode}:${i}`]; return mode === "tf" ? r !== undefined : r?.scored; }).length, 0); }
-  function chapterTotal(c) { return c.tf.length + c.essay.length; }
-  function updateOverall() {
-    const done = data.reduce((n,c)=>n+chapterDone(c),0), total = data.reduce((n,c)=>n+chapterTotal(c),0);
-    $("overall-progress").textContent = `${done} / ${total}`;
+
+  const state = {
+    theme: stored.theme === "light" ? "light" : "dark",
+    chapterId: null,
+    mode: "tf",
+    index: 0,
+    exam: false,
+    finished: false,
+    responses: stored.responses && typeof stored.responses === "object" ? stored.responses : {}
+  };
+
+  const getChapter = () => CHAPTERS.find((chapter) => chapter.id === state.chapterId) || null;
+  const keyFor = (mode, index) => `${state.chapterId}:${mode}:${index}`;
+  const countWords = (text) => {
+    const trimmed = String(text || "").trim();
+    return trimmed ? trimmed.split(/\s+/).length : 0;
+  };
+
+  function persist() {
+    try {
+      localStorage.setItem(STORE_KEY, JSON.stringify({ theme: state.theme, responses: state.responses }));
+    } catch (error) {
+      /* Storage may be unavailable; keep working in memory. */
+    }
+    updateGlobalProgress();
   }
+
+  function chapterStats(chapter) {
+    const stats = {
+      done: 0,
+      total: chapter.tf.length + chapter.essay.length,
+      tfTotal: chapter.tf.length,
+      tfCorrect: 0,
+      tfDone: 0,
+      essayDone: 0,
+      essayEarned: 0,
+      essayMax: 0
+    };
+
+    chapter.tf.forEach((question, index) => {
+      const response = state.responses[`${chapter.id}:tf:${index}`];
+      if (response !== undefined) {
+        stats.done += 1;
+        stats.tfDone += 1;
+        if (response === question.answer) stats.tfCorrect += 1;
+      }
+    });
+
+    chapter.essay.forEach((question, index) => {
+      const max = question.rubric.reduce((sum, item) => sum + item.points, 0);
+      stats.essayMax += max;
+      const response = state.responses[`${chapter.id}:essay:${index}`];
+      if (response && response.scored) {
+        stats.done += 1;
+        stats.essayDone += 1;
+        stats.essayEarned += Math.min(Number(response.score) || 0, max);
+      }
+    });
+
+    return stats;
+  }
+
+  function globalStats() {
+    return CHAPTERS.reduce((totals, chapter) => {
+      const stats = chapterStats(chapter);
+      totals.done += stats.done;
+      totals.total += stats.total;
+      totals.tf += stats.tfTotal;
+      totals.essay += chapter.essay.length;
+      return totals;
+    }, { done: 0, total: 0, tf: 0, essay: 0 });
+  }
+
+  function updateGlobalProgress() {
+    const totals = globalStats();
+    const pill = $("global-progress");
+    if (pill) pill.textContent = `${totals.done} / ${totals.total}`;
+  }
+
+  function applyTheme() {
+    document.documentElement.dataset.theme = state.theme;
+    const button = $("theme-button");
+    if (button) button.innerHTML = state.theme === "dark" ? SUN : MOON;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", state.theme === "dark" ? "#0b0d10" : "#f7f3ec");
+  }
+
+  function showView(view) {
+    ["home", "quiz", "results"].forEach((name) => {
+      $(`${name}-view`).classList.toggle("hidden", name !== view);
+    });
+  }
+
   function renderHome() {
-    const lang = state.lang;
-    $("chapter-list").innerHTML = data.map(c => {
-      const done = chapterDone(c), total = chapterTotal(c), percent = Math.round(done / total * 100);
-      return `<button class="chapter-card" data-chapter="${c.id}" data-number="${c.chapter}"><div class="chapter-card-top"><span class="chapter-no">CHAPTER ${c.chapter}</span><span class="chapter-icon">${c.icon}</span></div><h3>${esc(c.title[lang === "en" ? "en" : "ar"])}</h3><p>${esc(c.subtitle[lang === "en" ? "en" : "ar"])}</p><div class="question-counts"><span>25 ${t("tf")}</span><span>10 ${t("essay")}</span></div><div class="chapter-footer"><span>${done} ${t("progress")} ${t("of")} ${total} ${t("items")}</span><span class="mini-track"><i style="width:${percent}%"></i></span><span>→</span></div></button>`;
+    const totals = globalStats();
+    const percent = totals.total ? Math.round((totals.done / totals.total) * 100) : 0;
+
+    $("hero-ring").style.setProperty("--p", percent);
+    $("hero-percent").textContent = `${percent}%`;
+    $("hero-caption").textContent = percent === 0
+      ? "يلا نبدأ"
+      : percent === 100
+        ? "خلّصت كل الأسئلة"
+        : `جاوبت ${totals.done} من ${totals.total}`;
+    $("overall-progress").textContent = `${totals.done} من ${totals.total} متجاوب`;
+    $("fact-tf").textContent = totals.tf;
+    $("fact-essay").textContent = totals.essay;
+    $("fact-chapters").textContent = CHAPTERS.length;
+
+    $("chapter-list").innerHTML = CHAPTERS.map((chapter) => {
+      const stats = chapterStats(chapter);
+      const chapterPercent = stats.total ? Math.round((stats.done / stats.total) * 100) : 0;
+      const cta = stats.done === 0
+        ? "ابدأ الفصل"
+        : stats.done === stats.total
+          ? "راجع الفصل"
+          : "كمّل";
+      return `
+        <button class="chapter-card" type="button" data-chapter="${chapter.id}" data-number="${chapter.chapter}" style="--progress:${chapterPercent}%">
+          <div class="chapter-top">
+            <span class="chapter-tag">الفصل ${chapter.chapter}</span>
+            <span class="chapter-icon">${ICONS[chapter.icon] || ""}</span>
+          </div>
+          <h3>${esc(chapter.titleAr)}</h3>
+          <p class="chapter-sub">${esc(chapter.subtitleAr)}</p>
+          <div class="chapter-meta">
+            <span>${chapter.tf.length} سؤال True / False</span>
+            <span>${chapter.essay.length} مقال قصير</span>
+          </div>
+          <div class="chapter-progress">
+            <div class="bar"><i></i></div>
+            <span dir="ltr">${stats.done} / ${stats.total}</span>
+          </div>
+          <div class="chapter-footer">
+            <span>${cta}</span>
+            <span class="chapter-arrow" aria-hidden="true">←</span>
+          </div>
+        </button>`;
     }).join("");
-    updateOverall();
-  }
-  function openChapter(c) { state.chapter = c; state.mode = "tf"; state.index = 0; state.exam = false; state.finished = false; $("home-view").classList.add("hidden"); $("quiz-view").classList.remove("hidden"); renderQuiz(); window.scrollTo({ top: 0, behavior: "smooth" }); }
-  function renderQuiz() {
-    if (!state.chapter) return;
-    const m = I18N[state.lang], list = questions(); state.index = Math.min(state.index, list.length - 1);
-    $("quiz-kicker").textContent = `CHAPTER ${state.chapter.chapter} · ${state.mode === "tf" ? m.typeTf : m.typeEssay}`;
-    $("quiz-title").textContent = state.chapter.title[state.lang === "en" ? "en" : "ar"];
-    $("back-label").textContent = m.back; $("restart-label").textContent = m.restart; $("mode-tf").textContent = m.tf; $("mode-essay").textContent = m.essay; $("exam-label").textContent = m.exam; $("prev-button").textContent = m.previous;
-    $("next-button").textContent = state.index === list.length - 1 ? m.finish : m.next;
-    $("mode-tf").classList.toggle("active", state.mode === "tf"); $("mode-essay").classList.toggle("active", state.mode === "essay"); $("exam-mode").checked = state.exam;
-    $("question-counter").textContent = `${m.question} ${state.index + 1} ${m.of} ${list.length}`;
-    const done = list.filter((_,i)=>{ const r=state.responses[qKey(state.chapter,state.mode,i)]; return state.mode === "tf" ? r!==undefined : r?.scored; }).length;
-    let scoreText = `${done} ${m.progress}`;
-    if (state.mode === "tf" && (!state.exam || state.finished)) { const score = list.reduce((n,q,i)=> n + (state.responses[qKey(state.chapter,"tf",i)] === q.answer ? 1 : 0),0); scoreText += ` · ${m.score} ${score}/${list.length}`; }
-    $("score-counter").textContent = scoreText;
-    $("progress-fill").style.width = `${Math.round(done/list.length*100)}%`;
-    $("prev-button").disabled = state.index === 0; $("prev-button").style.opacity = state.index === 0 ? ".45" : "1";
-    $("result-panel").classList.toggle("hidden", !state.finished);
-    const q = list[state.index], r = response();
-    $("question-card").innerHTML = state.mode === "tf" ? renderTf(q,r) : renderEssay(q,r);
-    if (state.finished) renderResult(); else $("result-panel").innerHTML = "";
-  }
-  function renderTf(q,r) {
-    const lang = state.lang, reveal = r !== undefined && (!state.exam || state.finished), choices = [[true, lang === "en" ? "True" : "صح"], [false, lang === "en" ? "False" : "غلط"]].map(([value,label])=>{
-      const chosen = r === value; let cls = ""; if (reveal && value === q.answer) cls = "correct"; else if (reveal && chosen && value !== q.answer) cls = "incorrect";
-      return `<button class="answer-option tf-option ${cls}" data-answer="${value}" ${r !== undefined ? "disabled" : ""}><span class="option-letter">${value ? "✓" : "×"}</span><span>${label}</span></button>`;
-    }).join("");
-    let feedback = "";
-    if (reveal) { const good = r === q.answer; feedback = `<div class="feedback ${good ? "good" : "bad"}"><b>${good ? t("correct") : t("incorrect")}</b><p><b>${t("why")}: </b>${esc(q[lang === "en" ? "explain" : "expAr"])}</p></div>`; }
-    else if (r !== undefined) feedback = `<div class="feedback">${t("examSaved")}</div>`;
-    return `<p class="question-label">${t("typeTf")} · ${state.chapter.chapter}.${state.index+1}</p><h2 class="question-text">${esc(q.text)}</h2>${lang === "en" ? "" : `<p class="question-ar">${esc(q.ar)}</p>`}<p class="question-ar" style="margin-top:-10px">${t("chooseQuestion")}</p><div class="answer-list tf-list">${choices}</div>${feedback}`;
-  }
-  function renderEssay(q,r) {
-    const lang = state.lang, rubric = q.rubric.map((item,i)=>`<label class="rubric-row"><input type="checkbox" data-rubric="${i}" ${r?.checked?.includes(i)?"checked":""} ${r?.scored?"disabled":""}><span>${esc(item[lang === "en" ? "en" : "ar"])}</span><span class="rubric-points">${item.points} ${t("points")}</span></label>`).join("");
-    const answer = lang === "en" ? q.model : q.modelAr;
-    const showSample = r?.scored;
-    return `<p class="question-label">${t("typeEssay")} · ${state.chapter.chapter}.E${state.index+1}</p><h2 class="question-text">${esc(q.text)}</h2>${lang === "en" ? "" : `<p class="question-ar">${esc(q.ar)}</p>`}<p class="essay-prompt">${t("essayInstruction")}</p><textarea class="essay-space" id="essay-text" placeholder="${t("yourAnswer")}" ${r?.scored?"disabled":""}>${esc(r?.text || "")}</textarea><h3 class="rubric-title">${t("rubric")}</h3><div class="rubric-list">${rubric}</div><div class="essay-actions">${r?.scored ? `<span class="essay-score">${t("scored")}: ${r.score}/${q.rubric.reduce((n,x)=>n+x.points,0)}</span>` : `<button class="primary-button" id="score-essay">${t("submit")}</button>`}<span class="saved-note">${t("saved")}</span></div>${showSample ? `<details class="model-answer" open><summary>${t("model")}</summary><p>${esc(answer)}</p></details>` : ""}`;
-  }
-  function renderResult() {
-    const qs = state.chapter[state.mode]; let got=0,max=0;
-    if (state.mode === "tf") { max=qs.length; got=qs.reduce((n,q,i)=>n+(state.responses[qKey(state.chapter,state.mode,i)]===q.answer?1:0),0); }
-    else { qs.forEach((q,i)=>{const r=state.responses[qKey(state.chapter,state.mode,i)]; max+=q.rubric.reduce((n,x)=>n+x.points,0); got+=r?.score||0;}); }
-    const pct=max?Math.round(got/max*100):0;
-    $("result-panel").innerHTML = `<h3>${t("result")}: ${got} / ${max} (${pct}%)</h3><p>${state.exam ? t("examResult") : t("completed")} ${state.mode === "tf" ? "" : t("saved")}</p>`;
+
+    updateGlobalProgress();
   }
 
-  document.addEventListener("click", (e) => {
-    const card=e.target.closest("[data-chapter]"); if(card){const c=data.find(x=>x.id===card.dataset.chapter);openChapter(c);return;}
-    const answer=e.target.closest("[data-answer]"); if(answer && state.chapter){const selected=answer.dataset.answer === "true" ? true : answer.dataset.answer === "false" ? false : Number(answer.dataset.answer);state.responses[qKey(state.chapter,state.mode,state.index)]=selected;persist();renderQuiz();return;}
-    const mode=e.target.closest("[data-mode]"); if(mode){state.mode=mode.dataset.mode;state.index=0;state.finished=false;renderQuiz();return;}
-    const theme=e.target.closest("[data-theme-choice]"); if(theme){state.theme=theme.dataset.themeChoice;document.querySelectorAll("[data-theme-choice]").forEach(b=>b.classList.toggle("active",b===theme));return;}
-    if(e.target.closest("#setup-start")){state.lang=$("language-select").value;state.theme=document.querySelector("[data-theme-choice].active").dataset.themeChoice;persist();$("setup-modal").classList.add("hidden");applyPrefs();return;}
-    if(e.target.closest("#theme-button")){state.theme=state.theme==="dark"?"light":"dark";persist();applyPrefs();return;}
-    if(e.target.closest("#prefs-button")){ $("setup-modal").classList.remove("hidden"); return; }
-    if(e.target.closest("#back-button")){state.chapter=null;state.finished=false;$("quiz-view").classList.add("hidden");$("home-view").classList.remove("hidden");renderHome();window.scrollTo({top:0,behavior:"smooth"});return;}
-    if(e.target.closest("#restart-button")){if(confirm(t("restartAsk"))){for(const mode of ["tf","essay"])state.chapter[mode].forEach((_,i)=>delete state.responses[`${state.chapter.id}:${mode}:${i}`]);state.index=0;state.finished=false;persist();renderQuiz();}return;}
-    if(e.target.closest("#prev-button")){state.index=Math.max(0,state.index-1);renderQuiz();return;}
-    if(e.target.closest("#next-button")){if(state.index<questions().length-1){state.index++;renderQuiz();}else{state.finished=true;renderQuiz();}return;}
-    if(e.target.closest("#score-essay")){const q=questions()[state.index],key=qKey(state.chapter,state.mode,state.index),old=state.responses[key]||{};if(!old.text?.trim()){alert(t("noText"));return;}const checked=Array.from(document.querySelectorAll("[data-rubric]:checked")).map(x=>Number(x.dataset.rubric));const score=checked.reduce((n,i)=>n+q.rubric[i].points,0);state.responses[key]={text:old.text,checked,score,scored:true};persist();renderQuiz();return;}
+  function openChapter(id) {
+    if (!CHAPTERS.some((chapter) => chapter.id === id)) return;
+    state.chapterId = id;
+    state.mode = "tf";
+    state.index = 0;
+    state.exam = false;
+    state.finished = false;
+    showView("quiz");
+    renderQuiz();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function goHome() {
+    state.chapterId = null;
+    state.finished = false;
+    state.exam = false;
+    showView("home");
+    renderHome();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function renderQuiz() {
+    const chapter = getChapter();
+    if (!chapter) return;
+    const questions = chapter[state.mode];
+    state.index = Math.max(0, Math.min(state.index, questions.length - 1));
+
+    $("quiz-kicker").textContent = `الفصل ${chapter.chapter}`;
+    $("quiz-title").textContent = chapter.titleAr;
+
+    document.querySelectorAll("[data-mode]").forEach((button) => {
+      const active = button.dataset.mode === state.mode;
+      button.classList.toggle("active", active);
+      button.setAttribute("aria-selected", String(active));
+    });
+
+    $("exam-switch").classList.toggle("hidden", state.mode === "essay");
+    $("exam-mode").checked = state.exam;
+
+    $("question-counter").textContent = state.mode === "tf"
+      ? `عبارة ${state.index + 1} من ${questions.length}`
+      : `مقال ${state.index + 1} من ${questions.length}`;
+
+    if (state.mode === "tf") {
+      const answered = chapter.tf.filter((_, index) => state.responses[`${chapter.id}:tf:${index}`] !== undefined).length;
+      const correct = chapter.tf.reduce((sum, question, index) => (
+        sum + (state.responses[`${chapter.id}:tf:${index}`] === question.answer ? 1 : 0)
+      ), 0);
+      $("score-counter").innerHTML = state.exam
+        ? `${answered} متجاوب`
+        : `<span dir="ltr">${correct} / ${questions.length}</span> صح`;
+      $("key-hint").textContent = "دوس 1 للصح أو 2 للغلط";
+    } else {
+      const stats = chapterStats(chapter);
+      $("score-counter").innerHTML = stats.essayDone
+        ? `${stats.essayDone} متقيّم · <span dir="ltr">${stats.essayEarned} / ${stats.essayMax}</span> نقطة`
+        : "قيّم نفسك بالـrubric";
+      $("key-hint").textContent = "الأسهم بتنقلك بين الأسئلة";
+    }
+
+    const answeredInMode = state.mode === "tf"
+      ? chapter.tf.filter((_, index) => state.responses[`${chapter.id}:tf:${index}`] !== undefined).length
+      : chapter.essay.filter((_, index) => state.responses[`${chapter.id}:essay:${index}`] && state.responses[`${chapter.id}:essay:${index}`].scored).length;
+
+    $("progress-fill").style.width = `${Math.round((answeredInMode / questions.length) * 100)}%`;
+    $("prev-button").disabled = state.index === 0;
+    $("next-button").textContent = state.index === questions.length - 1 ? "خلّص الفصل" : "التالي ←";
+
+    const card = $("question-card");
+    card.innerHTML = state.mode === "tf"
+      ? tfQuestionHtml(chapter.tf[state.index], state.index)
+      : essayQuestionHtml(chapter.essay[state.index], state.index, chapter);
+
+    card.classList.remove("swap");
+    void card.offsetWidth;
+    card.classList.add("swap");
+  }
+
+  function tfQuestionHtml(question, index) {
+    const chapter = getChapter();
+    const response = state.responses[`${chapter.id}:tf:${index}`];
+    const reveal = response !== undefined && !state.exam;
+
+    const option = (value) => {
+      const chosen = response === value;
+      let classes = "tf-option";
+      if (reveal && value === question.answer) classes += " is-correct";
+      else if (reveal && chosen) classes += " is-wrong";
+      if (chosen) classes += " is-chosen";
+      return `
+        <button type="button" class="${classes}" data-value="${value}" ${response !== undefined ? "disabled" : ""} aria-pressed="${chosen}">
+          <span class="tf-icon">${value ? CHECK : CROSS}</span>
+          <span class="tf-label" dir="ltr">${value ? "True" : "False"}</span>
+          <span class="tf-key">${value ? "1" : "2"}</span>
+        </button>`;
+    };
+
+    let feedback = "";
+    if (reveal) {
+      const good = response === question.answer;
+      feedback = `
+        <div class="feedback ${good ? "good" : "bad"}" role="status">
+          <span class="feedback-icon">${good ? CHECK : CROSS}</span>
+          <div>
+            <b>${good ? "صح." : "مش للأسف."}</b>
+            <p class="feedback-en" dir="ltr" lang="en">${esc(question.explain)}</p>
+            <p class="feedback-ar" dir="rtl" lang="ar-EG">${esc(question.explainAr)}</p>
+          </div>
+        </div>`;
+    } else if (response !== undefined) {
+      feedback = `
+        <div class="feedback saved" role="status">
+          <span class="feedback-icon">${LOCK}</span>
+          <div>
+            <b>الإجابة محفوظة.</b>
+            <p>وضع الامتحان بيخفي الشرح لحد ما تخلّص وتفتح النتيجة.</p>
+          </div>
+        </div>`;
+    }
+
+    return `
+      <div class="q-meta">
+        <span class="q-type">True / False</span>
+        <span class="q-index">عبارة ${index + 1}</span>
+      </div>
+      <h2 class="q-text" dir="ltr" lang="en">${esc(question.text)}</h2>
+      <div class="tf-options">${option(true)}${option(false)}</div>
+      ${feedback}`;
+  }
+
+  function keywordsHtml(question) {
+    if (!Array.isArray(question.keywords) || question.keywords.length === 0) return "";
+    return `
+      <div class="keywords">
+        <h4>Keywords <span>· أهم الكلمات في الإجابة</span></h4>
+        <ul>
+          ${question.keywords.map((keyword) => `
+            <li><b dir="ltr" lang="en">${esc(keyword.en)}</b><span>${esc(keyword.ar)}</span></li>`).join("")}
+        </ul>
+      </div>`;
+  }
+
+  function essayQuestionHtml(question, index, chapter) {
+    const response = state.responses[`${chapter.id}:essay:${index}`] || {};
+    const max = question.rubric.reduce((sum, item) => sum + item.points, 0);
+    const checkedItems = Array.isArray(response.checked) ? response.checked : [];
+
+    const rubric = question.rubric.map((item, rubricIndex) => `
+      <label class="rubric-row">
+        <input type="checkbox" data-rubric="${rubricIndex}" ${checkedItems.includes(rubricIndex) ? "checked" : ""} ${response.scored ? "disabled" : ""}>
+        <span class="rubric-text" dir="ltr" lang="en">${esc(item.text)}</span>
+        <span class="rubric-points">${item.points} ${item.points === 1 ? "نقطة" : "نقاط"}</span>
+      </label>`).join("");
+
+    const actions = response.scored
+      ? `
+        <span class="score-badge">درجتك ${response.score} / ${max}</span>
+        <button type="button" class="ghost-button" id="reset-essay">أعد التقييم</button>
+        <span class="hint">قارن إجابتك بالنموذج والكلمات المهمة تحت.</span>`
+      : `
+        <button type="button" class="primary-button" id="score-essay">احسب درجتي</button>
+        <span class="hint">علّم على الأفكار اللي إجابتك غطّتها فعلًا. الدرجات الجزئية مسموحة.</span>`;
+
+    const model = response.scored
+      ? `
+        <details class="model-answer" open>
+          <summary>إجابة نموذجية <span>Sample answer · English</span></summary>
+          <p dir="ltr" lang="en">${esc(question.model)}</p>
+          ${keywordsHtml(question)}
+        </details>`
+      : "";
+
+    return `
+      <div class="q-meta">
+        <span class="q-type">Short essay</span>
+        <span class="q-index">مقال ${index + 1}</span>
+      </div>
+      <h2 class="q-text" dir="ltr" lang="en">${esc(question.text)}</h2>
+      <p class="q-hint">اكتب إجابتك بالإنجليزي بكلماتك، وبعدين قيّمها بالـrubric.</p>
+      <textarea class="essay-space" id="essay-text" dir="ltr" lang="en" placeholder="Write your answer in English here…" ${response.scored ? "disabled" : ""}>${esc(response.text || "")}</textarea>
+      <div class="essay-meta">
+        <span id="word-count">${countWords(response.text)} كلمة</span>
+        <span>${max} نقطة متاحة</span>
+      </div>
+      <h3 class="rubric-title">قيّم إجابتك بنفسك</h3>
+      <div class="rubric-list">${rubric}</div>
+      <div class="essay-actions">${actions}</div>
+      ${model}`;
+  }
+
+  function finishChapter() {
+    const chapter = getChapter();
+    if (!chapter) return;
+    const questions = chapter[state.mode];
+    const unanswered = questions.filter((_, index) => {
+      const response = state.responses[keyFor(state.mode, index)];
+      return state.mode === "tf" ? response === undefined : !(response && response.scored);
+    }).length;
+    if (unanswered && !confirm(`لسه فيه ${unanswered} سؤال متجاوبش في القسم ده. تحب تخلّص برضه؟`)) return;
+
+    state.finished = true;
+    renderResults();
+    showView("results");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function renderResults() {
+    const chapter = getChapter();
+    if (!chapter) return;
+    const stats = chapterStats(chapter);
+    const totalMax = stats.tfTotal + stats.essayMax;
+    const totalEarned = stats.tfCorrect + stats.essayEarned;
+    const percent = totalMax ? Math.round((totalEarned / totalMax) * 100) : 0;
+    const verdict = percent >= 85 ? "ممتاز!" : percent >= 65 ? "تقدم حلو." : "بداية كويسة.";
+    const unanswered = stats.total - stats.done;
+    const message = unanswered
+      ? `الدرجة محسوبة على كل أسئلة الفصل (${stats.total}). لسه ${unanswered} سؤال متجاوبش أو متقيّمش، وبيتحسبوا صفر في النسبة.`
+      : "جاوبت كل الأسئلة. راجع أي حاجة حسّيت إنك مش متأكد منها، وبعدين أعد الفصل تثبّت المعلومات.";
+
+    const tfNeedsReview = chapter.tf.some((question, index) => {
+      const response = state.responses[`${chapter.id}:tf:${index}`];
+      return response === undefined || response !== question.answer;
+    });
+
+    const tfRows = chapter.tf.map((question, index) => {
+      const response = state.responses[`${chapter.id}:tf:${index}`];
+      const status = response === undefined ? "skipped" : response === question.answer ? "ok" : "bad";
+      const mark = response === undefined ? "–" : response === question.answer ? CHECK : CROSS;
+      const your = response === undefined ? "متجاوبش" : response ? "True" : "False";
+      return `
+        <li class="review-row ${status}">
+          <span class="review-mark">${mark}</span>
+          <div class="review-body">
+            <p class="review-q" dir="ltr" lang="en">${esc(question.text)}</p>
+            <p class="review-meta">إجابتك: <b>${your}</b> · الإجابة الصح: <b>${question.answer ? "True" : "False"}</b></p>
+            <p class="review-why" dir="ltr" lang="en">${esc(question.explain)}</p>
+            <p class="review-why-ar" dir="rtl" lang="ar-EG">${esc(question.explainAr)}</p>
+          </div>
+        </li>`;
+    }).join("");
+
+    const essayRows = chapter.essay.map((question, index) => {
+      const response = state.responses[`${chapter.id}:essay:${index}`];
+      const maxPoints = question.rubric.reduce((sum, item) => sum + item.points, 0);
+      const checkedCount = response && Array.isArray(response.checked) ? response.checked.length : 0;
+      const meta = response && response.scored
+        ? `درجتك: <b>${response.score} / ${maxPoints}</b> · غطيت ${checkedCount} من ${question.rubric.length} نقطة في الـrubric`
+        : "لسه متقيّمش";
+      return `
+        <li class="review-row essay">
+          <div class="review-body">
+            <p class="review-q" dir="ltr" lang="en">${esc(question.text)}</p>
+            <p class="review-meta">${meta}</p>
+            <details class="model-answer compact">
+              <summary>إجابة نموذجية <span>Sample answer</span></summary>
+              <p dir="ltr" lang="en">${esc(question.model)}</p>
+              ${keywordsHtml(question)}
+            </details>
+          </div>
+        </li>`;
+    }).join("");
+
+    $("results-view").innerHTML = `
+      <div class="results-hero">
+        <div class="score-ring" style="--p:${percent}">
+          <div class="ring-inner"><b>${percent}%</b><small>الدرجة</small></div>
+        </div>
+        <div class="results-copy">
+          <p class="eyebrow"><span></span>الفصل ${chapter.chapter} · النتيجة</p>
+          <h1>${verdict}</h1>
+          <p class="lede">${message}</p>
+          <div class="result-stats">
+            <div class="result-stat"><span>True / False</span><b dir="ltr">${stats.tfCorrect} <small>/ ${stats.tfTotal}</small></b></div>
+            <div class="result-stat"><span>درجات المقال</span><b dir="ltr">${stats.essayEarned} <small>/ ${stats.essayMax}</small></b></div>
+            <div class="result-stat"><span>متجاوب</span><b dir="ltr">${stats.done} <small>/ ${stats.total}</small></b></div>
+          </div>
+          <div class="results-actions">
+            <button type="button" class="primary-button" id="results-back">رجوع للفصول</button>
+            <button type="button" class="ghost-button" id="retake-button">أعد الفصل</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="review">
+        <div class="section-heading compact">
+          <div>
+            <p class="eyebrow"><span></span>مراجعة الإجابات</p>
+            <h2>إيه اللي محتاج تراجعه؟</h2>
+          </div>
+          <span class="progress-total">${stats.done} من ${stats.total} متجاوب</span>
+        </div>
+        <details class="review-block" ${tfNeedsReview ? "open" : ""}>
+          <summary>عبارات True / False <span>${stats.tfCorrect} / ${stats.tfTotal} صح</span></summary>
+          <ul class="review-list">${tfRows}</ul>
+        </details>
+        <details class="review-block">
+          <summary>مقالات قصيرة <span>${stats.essayEarned} / ${stats.essayMax} نقطة</span></summary>
+          <ul class="review-list">${essayRows}</ul>
+        </details>
+      </div>`;
+  }
+
+  function chooseTf(value) {
+    const chapter = getChapter();
+    if (!chapter || state.mode !== "tf") return;
+    const key = keyFor("tf", state.index);
+    if (state.responses[key] !== undefined) return;
+    state.responses[key] = value;
+    persist();
+    renderQuiz();
+  }
+
+  function scoreEssay() {
+    const chapter = getChapter();
+    if (!chapter) return;
+    const question = chapter.essay[state.index];
+    const key = keyFor("essay", state.index);
+    const text = String(state.responses[key]?.text || "").trim();
+    if (text.length < 10) {
+      alert("اكتب إجابتك الأول، وبعدين احسب درجتك.");
+      return;
+    }
+    const checked = Array.from(document.querySelectorAll("[data-rubric]:checked"))
+      .map((input) => Number(input.dataset.rubric));
+    if (checked.length === 0 && !confirm("انت معلّمتش على أي نقطة في الـrubric. تحب تسلّم بدرجة صفر؟")) return;
+    const score = checked.reduce((sum, index) => sum + question.rubric[index].points, 0);
+    state.responses[key] = { text, checked, score, scored: true };
+    persist();
+    renderQuiz();
+  }
+
+  function restartChapter(startMode) {
+    const chapter = getChapter();
+    if (!chapter) return false;
+    if (!confirm("هتمسح كل إجابات الفصل ده وتبدأ المحاولة من الأول. متأكد؟")) return false;
+    ["tf", "essay"].forEach((mode) => {
+      chapter[mode].forEach((_, index) => {
+        delete state.responses[`${chapter.id}:${mode}:${index}`];
+      });
+    });
+    if (startMode) state.mode = startMode;
+    state.index = 0;
+    state.exam = false;
+    state.finished = false;
+    persist();
+    renderQuiz();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    return true;
+  }
+
+  document.addEventListener("click", (event) => {
+    const target = event.target;
+
+    if (target.closest("#theme-button")) {
+      state.theme = state.theme === "dark" ? "light" : "dark";
+      persist();
+      applyTheme();
+      return;
+    }
+
+    const chapterCard = target.closest("[data-chapter]");
+    if (chapterCard) {
+      openChapter(chapterCard.dataset.chapter);
+      return;
+    }
+
+    const modeButton = target.closest("[data-mode]");
+    if (modeButton) {
+      const nextMode = modeButton.dataset.mode;
+      if (!state.chapterId || nextMode === state.mode) return;
+      state.mode = nextMode;
+      state.index = 0;
+      state.exam = false;
+      state.finished = false;
+      renderQuiz();
+      return;
+    }
+
+    const answerButton = target.closest("[data-value]");
+    if (answerButton) {
+      chooseTf(answerButton.dataset.value === "true");
+      return;
+    }
+
+    if (target.closest("#back-button")) { goHome(); return; }
+
+    if (target.closest("#restart-button")) { restartChapter(); return; }
+
+    if (target.closest("#prev-button")) {
+      if (state.index > 0) {
+        state.index -= 1;
+        renderQuiz();
+      }
+      return;
+    }
+
+    if (target.closest("#next-button")) {
+      const questions = getChapter()?.[state.mode] || [];
+      if (state.index < questions.length - 1) {
+        state.index += 1;
+        renderQuiz();
+      } else {
+        finishChapter();
+      }
+      return;
+    }
+
+    if (target.closest("#score-essay")) { scoreEssay(); return; }
+
+    if (target.closest("#reset-essay")) {
+      const key = keyFor("essay", state.index);
+      const text = state.responses[key]?.text || "";
+      state.responses[key] = { text };
+      persist();
+      renderQuiz();
+      return;
+    }
+
+    if (target.closest("#results-back")) { goHome(); return; }
+
+    if (target.closest("#retake-button")) {
+      if (restartChapter("tf")) {
+        showView("quiz");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      return;
+    }
   });
-  document.addEventListener("input",e=>{if(e.target.id==="essay-text"&&state.chapter){const key=qKey(state.chapter,state.mode,state.index);state.responses[key]={...(state.responses[key]||{}),text:e.target.value};persist();}});
-  document.addEventListener("change",e=>{if(e.target.id==="exam-mode"){state.exam=e.target.checked;state.finished=false;renderQuiz();}});
-  $("language-select").addEventListener("change",e=>{state.lang=e.target.value;document.documentElement.lang=state.lang==="en"?"en":"ar";document.documentElement.dir=I18N[state.lang].dir;applyPrefs();});
-  document.addEventListener("keydown",e=>{if(e.key==="Escape")$("setup-modal").classList.add("hidden");});
-  applyPrefs();
-  if(!saved.lang||!saved.theme)$("setup-modal").classList.remove("hidden");
+
+  document.addEventListener("input", (event) => {
+    if (event.target.id !== "essay-text" || !state.chapterId) return;
+    const key = keyFor("essay", state.index);
+    const previous = state.responses[key] || {};
+    state.responses[key] = { ...previous, text: event.target.value };
+    persist();
+    const counter = $("word-count");
+    if (counter) counter.textContent = `${countWords(event.target.value)} كلمة`;
+  });
+
+  document.addEventListener("change", (event) => {
+    if (event.target.id === "exam-mode") {
+      state.exam = event.target.checked;
+      state.finished = false;
+      renderQuiz();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if ($("quiz-view").classList.contains("hidden")) return;
+    const tag = document.activeElement ? document.activeElement.tagName : "";
+    if (["INPUT", "TEXTAREA", "SELECT"].includes(tag)) return;
+
+    if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      const questions = getChapter()?.[state.mode] || [];
+      if (state.index < questions.length - 1) {
+        state.index += 1;
+        renderQuiz();
+      } else {
+        finishChapter();
+      }
+      return;
+    }
+
+    if (event.key === "ArrowRight") {
+      event.preventDefault();
+      if (state.index > 0) { state.index -= 1; renderQuiz(); }
+      return;
+    }
+
+    if (state.mode !== "tf") return;
+    const key = event.key.toLowerCase();
+    if (key === "1" || key === "t") { event.preventDefault(); chooseTf(true); }
+    if (key === "2" || key === "f") { event.preventDefault(); chooseTf(false); }
+  });
+
+  applyTheme();
+  showView("home");
+  renderHome();
 })();

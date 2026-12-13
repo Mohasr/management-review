@@ -1,97 +1,782 @@
 window.MANAGEMENT_QUIZ = [
   {
-    id: "chapter-11", chapter: 11, title: { en: "Designing Organizational Structure", ar: "تصميم الهيكل التنظيمي" }, subtitle: { en: "Organizing work and assigning authority", ar: "تنظيم الشغل وتوزيع الصلاحيات" }, icon: "⌘",
-    source: { en: "Chapter 11 PowerPoint and illustrated notes", ar: "عرض Chapter 11 والملخصات المصوّرة" },
+    id: "chapter-11",
+    chapter: 11,
+    titleEn: "Designing Organizational Structure",
+    titleAr: "تصميم الهيكل التنظيمي",
+    subtitleEn: "How work is divided, coordinated, and given authority.",
+    subtitleAr: "الشغل بيتقسم ويتنسق وتتوزع الصلاحيات إزاي.",
+    icon: "structure",
+    source: "Chapter 11 — lecture slides and illustrated notes",
     tf: [
-      { text: "Organizing means arranging and structuring work to accomplish an organization’s goals.", ar: "التنظيم معناه ترتيب وهيكلة الشغل علشان المنظمة تحقق أهدافها.", answer: true, explain: "That is the definition of organizing in the chapter.", expAr: "ده تعريف التنظيم في الفصل." },
-      { text: "Organizational structure is the formal arrangement of jobs within an organization.", ar: "الهيكل التنظيمي هو الترتيب الرسمي للوظائف داخل المنظمة.", answer: true, explain: "Structure describes how jobs are formally arranged.", expAr: "الهيكل بيوصف ترتيب الوظائف بشكل رسمي." },
-      { text: "Organizational design in this chapter has four key elements, including work specialization and formalization.", ar: "التصميم التنظيمي بيشمل ستة عناصر، منهم التخصص في العمل والرسمية.", answer: false, explain: "The chapter identifies six elements, not four: work specialization, departmentalization, chain of command, span of control, centralization/decentralization, and formalization.", expAr: "الفصل بيحدد ستة عناصر مش أربعة: التخصص، وتقسيم الإدارات، وسلسلة القيادة، ومدى الإشراف، والمركزية أو اللامركزية، والرسمية." },
-      { text: "Work specialization means that one employee completes every step of a job from start to finish.", ar: "التخصص في العمل معناه إن موظف واحد يعمل كل خطوات المهمة من أولها لآخرها.", answer: false, explain: "Specialization divides work into separate jobs, with different people performing different steps.", expAr: "التخصص بيقسم الشغل لمهام منفصلة، وأشخاص مختلفين ممكن ينفذوا خطوات مختلفة." },
-      { text: "Work specialization always increases productivity, even when it becomes excessive.", ar: "التخصص ممكن يحسن الكفاءة، لكن المبالغة فيه ممكن في الآخر تقلل الإنتاجية.", answer: false, explain: "Specialization can improve efficiency at first, but over-specialization can cause human costs that lower productivity.", expAr: "التخصص ممكن يحسن الكفاءة في الأول، لكن المبالغة فيه تسبب أضرار إنسانية تقلل الإنتاجية." },
-      { text: "Boredom, fatigue, stress, poor quality, absenteeism, and turnover can result from over-specialization.", ar: "الملل والإجهاد والضغط وضعف الجودة والغياب وترك الشغل ممكن ينتجوا عن المبالغة في التخصص.", answer: true, explain: "These are examples of the human diseconomies listed in the material.", expAr: "دي أمثلة للتكاليف الإنسانية اللي الملخص ذكرها بسبب التخصص الزائد." },
-      { text: "Functional departmentalization groups jobs by territory or geographic area.", ar: "التقسيم الوظيفي بيجمع الوظائف حسب المنطقة الجغرافية.", answer: false, explain: "Functional grouping is by business function. Grouping by territory is geographical departmentalization.", expAr: "التقسيم الوظيفي حسب التخصص. التقسيم حسب المنطقة اسمه جغرافي." },
-      { text: "Geographical departmentalization groups jobs around product lines.", ar: "التقسيم الجغرافي بيجمع الوظائف حسب المنطقة أو المكان.", answer: false, explain: "Geographical departmentalization is based on territory or location. Grouping jobs around product lines is product departmentalization.", expAr: "التقسيم الجغرافي حسب المنطقة أو الموقع. أما التجميع حسب خطوط المنتجات فهو تقسيم حسب المنتج." },
-      { text: "Product departmentalization groups jobs around product lines.", ar: "تقسيم الإدارات حسب المنتج بيجمع الوظائف حوالين خطوط المنتجات.", answer: true, explain: "A business may create separate units for different product lines.", expAr: "الشركة ممكن تعمل وحدات منفصلة لكل خط منتجات." },
-      { text: "Process departmentalization groups jobs by customer type and needs.", ar: "تقسيم الإدارات حسب العملية بيجمع الوظائف حسب مراحل سير الشغل.", answer: false, explain: "Process grouping follows stages or flow of work. Grouping by customer type and needs is customer departmentalization.", expAr: "التقسيم حسب العملية بيتبع مراحل الشغل. أما التجميع حسب نوع العميل واحتياجاته فهو تقسيم حسب العميل." },
-      { text: "Customer departmentalization groups jobs by customer type and needs.", ar: "تقسيم الإدارات حسب العميل بيجمع الوظائف حسب نوع العميل واحتياجاته.", answer: true, explain: "Different customer groups may have separate teams to serve their needs.", expAr: "ممكن يبقى لكل فئة عملاء فرق منفصلة تناسب احتياجاتها." },
-      { text: "The chain of command is the continuous line of authority from upper levels to lower levels.", ar: "سلسلة القيادة هي خط السلطة المتصل من المستويات العليا للدنيا.", answer: true, explain: "It also clarifies who reports to whom.", expAr: "وكمان بتوضح مين بيرفع تقاريره لمين." },
-      { text: "Authority is the obligation to perform assigned work, while responsibility is the right to give orders.", ar: "السلطة هي الالتزام بتنفيذ الشغل، والمسؤولية هي حق إصدار الأوامر.", answer: false, explain: "The definitions are reversed: authority is the right to give orders; responsibility is the obligation to perform.", expAr: "التعريفين مقلوبين: السلطة حق إصدار الأوامر، والمسؤولية التزام بتنفيذ الشغل." },
-      { text: "Unity of command means that each employee should have one boss.", ar: "وحدة الأمر معناها إن كل موظف يكون له رئيس واحد.", answer: true, explain: "The notes summarize unity of command as one boss for each employee.", expAr: "الملخص بيشرح وحدة الأمر إن لكل موظف رئيس واحد." },
-      { text: "Span of control is the number of employees a manager can effectively and efficiently supervise.", ar: "مدى الإشراف هو عدد الموظفين اللي المدير يقدر يتابعهم بفعالية وكفاءة.", answer: true, explain: "That is the definition used in the chapter notes.", expAr: "ده التعريف المستخدم في ملخصات الفصل." },
-      { text: "Physical proximity and task standardization can affect how many employees a manager can supervise.", ar: "قرب الموظفين وتوحيد المهام ممكن يأثروا على عدد الموظفين اللي المدير يقدر يشرف عليهم.", answer: true, explain: "Both factors appear in the material’s list of span-of-control influences.", expAr: "العاملين دول ضمن قائمة العوامل اللي بتأثر على مدى الإشراف." },
-      { text: "A sophisticated information system and a strong organizational culture have no effect on span of control.", ar: "نظام المعلومات المتطور والثقافة التنظيمية القوية ممكن يساعدوا على مدى إشراف أوسع.", answer: false, explain: "The chapter lists information-system sophistication and organizational culture among factors affecting span of control.", expAr: "الفصل بيذكر تطور نظام المعلومات والثقافة التنظيمية ضمن العوامل المؤثرة في مدى الإشراف." },
-      { text: "Centralization pushes decision-making authority down to the lowest organizational levels.", ar: "المركزية بتنقل صلاحية القرار لأقل المستويات التنظيمية.", answer: false, explain: "Centralization concentrates decisions at upper levels. Pushing decisions downward is decentralization.", expAr: "المركزية بتركز القرارات في المستويات العليا. نقلها لتحت اسمه لامركزية." },
-      { text: "Decentralization concentrates decision-making at upper organizational levels.", ar: "اللامركزية بتنقل القرارات لمستويات أقرب للناس اللي بتنفذ الشغل.", answer: false, explain: "That describes centralization. Decentralization pushes decisions closer to the people doing the work.", expAr: "ده وصف المركزية. اللامركزية بتنقل القرار لمستويات أقرب للناس اللي بتنفذ الشغل." },
-      { text: "Employee empowerment reduces employees’ decision-making authority.", ar: "تمكين الموظفين بيزود صلاحيتهم في اتخاذ القرار.", answer: false, explain: "Employee empowerment increases employees’ decision-making authority.", expAr: "تمكين الموظفين بيزود صلاحيتهم في اتخاذ القرار." },
-      { text: "High formalization means employees face fewer rules and have greater discretion.", ar: "الرسمية العالية معناها إن الوظائف موحدة وحرية التصرف محدودة.", answer: false, explain: "High formalization means more rules and less discretion. Fewer rules and more discretion describe low formalization.", expAr: "الرسمية العالية معناها قواعد أكتر وحرية أقل. القواعد الأقل والحرية الأكبر معناها رسمية منخفضة." },
-      { text: "Organic structures are usually characterized by rigid departmentalization and high formalization.", ar: "الهياكل العضوية غالبًا بتتميز بتقسيم جامد للإدارات ورسمية عالية.", answer: false, explain: "Those features describe mechanistic structures. Organic structures tend to be flexible, decentralized, and less formalized.", expAr: "دي صفات الهيكل الميكانيكي. الهيكل العضوي غالبًا مرن ولامركزي ورسالته أقل رسمية." },
-      { text: "Mechanistic structures tend to have a clear chain of command, centralization, and high formalization.", ar: "الهياكل الميكانيكية غالبًا فيها سلسلة قيادة واضحة ومركزية ورسمية عالية.", answer: true, explain: "These are core features of mechanistic structures shown in the comparison.", expAr: "دي صفات أساسية للهيكل الميكانيكي في المقارنة." },
-      { text: "A matrix structure may involve dual authority because employees work on projects and report through functional lines.", ar: "الهيكل المصفوفي ممكن يكون فيه سلطتين لأن الموظف بيشتغل على مشروع ويتبع كمان إدارته الوظيفية.", answer: true, explain: "Matrix/project structures combine functional specialists with project work, which can create dual reporting.", expAr: "المصفوفي بيجمع المتخصصين الوظيفيين مع شغل المشروعات، وده ممكن يعمل خطّي تبعية." },
-      { text: "A virtual organization may consist of a small full-time core and outside specialists hired as needed.", ar: "المنظمة الافتراضية ممكن يكون ليها فريق أساسي صغير ومتخصصين من بره وقت الحاجة.", answer: true, explain: "That is the description of a virtual organization in the chapter.", expAr: "ده وصف المنظمة الافتراضية في الفصل." }
+      {
+        text: "Organizing is the process of arranging and structuring work to accomplish an organization's goals.",
+        answer: true,
+        explain: "Organizing is arranging and structuring work to accomplish the organization's goals.",
+        explainAr: "التنظيم هو ترتيب وهيكلة الشغل علشان المنظمة توصل لأهدافها. يعني مش مجرد ترتيب مكاتب، لكن تقسيم وتنسيق وتوزيع مسؤوليات."
+      },
+      {
+        text: "Organizational structure is the formal arrangement of jobs within an organization.",
+        answer: true,
+        explain: "Organizational structure is the formal arrangement of jobs inside the organization.",
+        explainAr: "الهيكل التنظيمي هو الشكل الرسمي لترتيب الوظائف جوه المنظمة، وبيوضح مين بيعمل إيه ومين بيتبع مين."
+      },
+      {
+        text: "Organizational design considers only work specialization and departmentalization.",
+        answer: false,
+        explain: "Organizational design involves six elements: work specialization, departmentalization, chain of command, span of control, centralization/decentralization, and formalization.",
+        explainAr: "التصميم التنظيمي بياخد قرارات في ست عناصر: التخصص في العمل، تقسيم الإدارات، سلسلة القيادة، مدى الإشراف، المركزية/اللامركزية، والرسمية. مش عنصرين بس."
+      },
+      {
+        text: "The only purpose of organizing is to divide work; coordination and resource allocation are not part of it.",
+        answer: false,
+        explain: "Organizing divides work, assigns tasks and responsibilities, coordinates diverse tasks, clusters jobs into units, establishes authority relationships, and allocates resources.",
+        explainAr: "أهداف التنظيم أوسع بكتير: تقسيم الشغل، توزيع المهام والمسؤوليات، تنسيق الأعمال المختلفة، تجميع الوظائف في وحدات، تحديد العلاقات وخطوط السلطة، وتخصيص الموارد."
+      },
+      {
+        text: "Work specialization means grouping jobs by business function.",
+        answer: false,
+        explain: "Work specialization is the degree to which tasks are divided into separate jobs, with each step completed by a different person. Grouping by function is departmentalization.",
+        explainAr: "التخصص في العمل معناه تقسيم المهام لوظائف منفصلة وكل خطوة بيعملها شخص مختلف. أما تجميع الوظائف حسب النشاط الإداري فهو نوع من تقسيم الإدارات."
+      },
+      {
+        text: "The productivity curve shows productivity rising with specialization up to a point, then falling as human diseconomies set in.",
+        answer: true,
+        explain: "Specialization raises productivity at first, but eventually boredom, fatigue, stress, poor quality, absenteeism, and turnover pull productivity down.",
+        explainAr: "منحنى الإنتاجية بيطلع مع التخصص لحد نقطة معينة، وبعدها بينزل لأن مشاكل البشر زي الملل والإجهاد والتوتر وسوء الجودة والغياب بتغلب مكاسب التخصص."
+      },
+      {
+        text: "Overspecialization usually improves quality and lowers turnover.",
+        answer: false,
+        explain: "Overspecialization can cause boredom, fatigue, stress, poor quality, increased absenteeism, and higher turnover.",
+        explainAr: "التخصص الزيادة بيجيب ملل وإجهاد وتوتر وجودة أقل وغياب ودوران أعلى. يعني بيقلل الجودة ويرفع الدوران، مش العكس."
+      },
+      {
+        text: "Functional departmentalization groups jobs by the functions performed, such as operations, finance, or marketing.",
+        answer: true,
+        explain: "Functional grouping follows the business functions performed inside the organization.",
+        explainAr: "تقسيم الإدارات الوظيفي بيجمع الشغل حسب الوظيفة نفسها، زي العمليات أو المالية أو التسويق."
+      },
+      {
+        text: "Geographical departmentalization groups jobs on the basis of territory or geography.",
+        answer: true,
+        explain: "Geographical grouping is based on territory or geography, such as regions or branches.",
+        explainAr: "التقسيم الجغرافي بيجمع الشغل حسب المكان أو الإقليم، زي فرع القاهرة وفرع الإسكندرية."
+      },
+      {
+        text: "Product departmentalization groups jobs by territory.",
+        answer: false,
+        explain: "Product departmentalization groups jobs by product line. Grouping by territory is geographical departmentalization.",
+        explainAr: "تقسيم الإدارات حسب المنتج بيجمع الشغل حسب خط المنتج. أما التجميع حسب المكان فده التقسيم الجغرافي."
+      },
+      {
+        text: "Process departmentalization groups jobs on the basis of product or customer flow.",
+        answer: true,
+        explain: "Process grouping follows the stages in a product's or customer's flow through the organization.",
+        explainAr: "تقسيم الإدارات حسب العملية بيتبع مسار المنتج أو العميل جوه المنظمة، زي استقبال الطلب ثم التجهيز ثم الشحن."
+      },
+      {
+        text: "Customer departmentalization groups jobs by product line.",
+        answer: false,
+        explain: "Customer departmentalization groups jobs by the type of customer and their needs; product line is the basis for product departmentalization.",
+        explainAr: "التقسيم حسب العميل بيجمع الشغل حسب نوع العميل واحتياجاته. أما حسب خط المنتج فهو تقسيم المنتج."
+      },
+      {
+        text: "The chain of command is the obligation to perform assigned work.",
+        answer: false,
+        explain: "The chain of command is the continuous line of authority from the top of the organization to the lowest levels that clarifies who reports to whom. The obligation to perform work is responsibility.",
+        explainAr: "سلسلة القيادة هي الخط المتصل للسلطة من أعلى المنظمة لأدناها، وبتوضح مين بيتبع مين. أما الالتزام بأداء الشغل فهو المسؤولية."
+      },
+      {
+        text: "Authority is the obligation to perform work, and responsibility is the right to give orders.",
+        answer: false,
+        explain: "The definitions are reversed: authority is the right to give orders, while responsibility is the obligation to perform assigned work.",
+        explainAr: "الجملة عكست التعريفين. السلطة هي حق المدير إنه يصدر أوامر، والمسؤولية هي الالتزام بتنفيذ الشغل المطلوب."
+      },
+      {
+        text: "Unity of command means that each employee should report to only one manager.",
+        answer: true,
+        explain: "Unity of command gives each employee one boss, which keeps accountability clear.",
+        explainAr: "وحدة الأمر معناها إن كل موظف له مدير واحد بس يتبع له، وده بيخلي المساءلة واضحة."
+      },
+      {
+        text: "Span of control is the number of employees a manager can effectively and efficiently supervise.",
+        answer: true,
+        explain: "Span of control describes how many employees one manager can supervise effectively and efficiently.",
+        explainAr: "مدى الإشراف هو عدد الموظفين اللي المدير يقدر يشرف عليهم بفاعلية وكفاءة."
+      },
+      {
+        text: "Span of control is unaffected by the manager's skills or the employees' characteristics.",
+        answer: false,
+        explain: "Span width is affected by the manager's skills and abilities, employee characteristics, work characteristics, task similarity or complexity, physical proximity, task standardization, information-system sophistication, and organizational culture and style.",
+        explainAr: "مدى الإشراف بيتأثر بمهارات المدير، خصائص الموظفين، طبيعة الشغل، تشابه أو تعقيد المهام، القرب المكاني، درجة توحيد المهام، تطور نظم المعلومات، وثقافة المنظمة وأسلوب المدير."
+      },
+      {
+        text: "A mechanistic organization has high specialization, rigid departmentalization, narrow spans of control, centralization, and high formalization.",
+        answer: true,
+        explain: "Those are the defining features of a mechanistic, tightly controlled structure.",
+        explainAr: "دي صفات الهيكل الميكانيكي (الجامد): تخصص عالي، تقسيم إدارات جامد، مدى إشراف ضيق، مركزية، ورسمية عالية."
+      },
+      {
+        text: "An organic organization uses cross-functional teams, free information flow, wide spans of control, decentralization, and low formalization.",
+        answer: true,
+        explain: "Organic structures are flexible: teams cut across functions and levels, information moves freely, and employees have more discretion.",
+        explainAr: "الهيكل العضوي (المرن) بيعتمد على فرق متعددة الوظائف، تدفق حر للمعلومات، مدى إشراف واسع، لامركزية، ورسمية قليلة."
+      },
+      {
+        text: "Organic organizations usually have narrow spans of control and highly formalized jobs.",
+        answer: false,
+        explain: "Organic organizations have wide spans of control and low formalization. Narrow spans and high formalization belong to mechanistic structures.",
+        explainAr: "العضوي بالعكس: مدى إشراف واسع ورسمية قليلة. المدى الضيق والرسمية العالية من صفات الهيكل الميكانيكي."
+      },
+      {
+        text: "Centralization pushes decision making down to managers closest to the action.",
+        answer: false,
+        explain: "Centralization concentrates decision making at upper levels. Pushing decisions downward is decentralization.",
+        explainAr: "المركزية بتحصر اتخاذ القرارات في المستويات العليا. إنزال القرارات للمديرين الأقرب للتنفيذ ده اللامركزية."
+      },
+      {
+        text: "Decentralization moves decision making to lower levels, closer to where the work happens.",
+        answer: true,
+        explain: "Decentralization gives managers closest to the action more authority to decide.",
+        explainAr: "اللامركزية بتنزل اتخاذ القرار لمستويات أدنى، قريبة من مكان تنفيذ الشغل."
+      },
+      {
+        text: "Employee empowerment increases employees' decision-making authority.",
+        answer: true,
+        explain: "Empowerment gives employees more authority to make decisions about their work.",
+        explainAr: "تمكين الموظفين معناه زيادة سلطة الموظف في اتخاذ القرار، مش تقليلها."
+      },
+      {
+        text: "Formalization is the degree to which jobs are standardized and behavior is guided by rules.",
+        answer: true,
+        explain: "Formalization measures how much rules, procedures, and written guidelines shape what employees do.",
+        explainAr: "الرسمية هي درجة توحيد الوظائف وضبط السلوك بالقواعد واللوائح والإجراءات المكتوبة."
+      },
+      {
+        text: "In a highly formalized job, employees have little discretion over what is to be done.",
+        answer: true,
+        explain: "High formalization leaves little room for discretion because rules and procedures specify the work.",
+        explainAr: "لما الرسمية عالية، الموظف عنده مساحة قرار قليلة جدًا لأن القواعد واللوائح بتحدد الشغل."
+      },
+      {
+        text: "A simple structure has high departmentalization, narrow spans of control, and high formalization.",
+        answer: false,
+        explain: "A simple structure has low departmentalization, wide spans of control, centralized authority, and little formalization.",
+        explainAr: "الهيكل البسيط فيه تقسيم إدارات قليل، مدى إشراف واسع، سلطة مركزية، ورسمية قليلة. الجملة وصفت عكس كده."
+      },
+      {
+        text: "A functional structure groups activities by the functions performed, such as operations, finance, marketing, and human resources.",
+        answer: true,
+        explain: "Functional structures organize work around business functions.",
+        explainAr: "الهيكل الوظيفي بيجمّع الأنشطة حسب الوظيفة: عمليات، مالية، تسويق، وموارد بشرية."
+      },
+      {
+        text: "A divisional structure separates the organization into business units with limited autonomy.",
+        answer: true,
+        explain: "Divisional structures create separate business units, each with limited autonomy.",
+        explainAr: "الهيكل التقسيمي بيفصل المنظمة لوحدات أعمال، وكل وحدة لها استقلالية محدودة."
+      },
+      {
+        text: "A team structure is built around rigid functional silos rather than work groups or self-managed teams.",
+        answer: false,
+        explain: "A team structure is built around work groups or self-managed teams that cut across functions.",
+        explainAr: "هيكل الفرق بيتبني حوالين فرق شغل أو فرق بتدير نفسها، مش حواجز وظيفية جامدة."
+      },
+      {
+        text: "In a matrix or project structure, every employee reports to only one manager.",
+        answer: false,
+        explain: "Matrix and project structures create dual authority, so an employee may report to both a functional manager and a project manager.",
+        explainAr: "المصفوفي/المشروعات بيعمل سلطة مزدوجة: الموظف ممكن يتبع مدير وظيفي ومدير مشروع في نفس الوقت."
+      },
+      {
+        text: "A virtual or network structure keeps all work inside a large core and never uses outside specialists.",
+        answer: false,
+        explain: "A virtual or network structure keeps a small core and brings in outside specialists as needed.",
+        explainAr: "الهيكل الافتراضي/الشبكي بيعتمد على نواة صغيرة وبيستعين بمتخصصين من بره حسب الحاجة. مش كل الشغل جوه نواة كبيرة."
+      },
+      {
+        text: "An effective organizational structure guarantees goal achievement without any need for coordination.",
+        answer: false,
+        explain: "An effective structure helps people achieve goals efficiently, but it still depends on coordination and integration.",
+        explainAr: "الهيكل الفعال بيساعد على تحقيق الأهداف بكفاءة، لكنه محتاج تنسيق وتكامل. مش بيضمن النجاح لوحده من غير تنسيق."
+      }
     ],
     essay: [
-      { text: "Explain how work specialization can raise productivity at first and lower it when taken too far.", ar: "اشرح إزاي التخصص في العمل ممكن يرفع الإنتاجية في الأول ويقللها لو زاد عن حده.", rubric: [{ en: "Explains division of work into separate tasks and efficiency gains", ar: "يوضح تقسيم الشغل لمهام ومكاسب الكفاءة", points: 2 }, { en: "Names human costs such as boredom, fatigue, stress, poor quality, absence, or turnover", ar: "يذكر أضرار زي الملل أو الإجهاد أو الجودة الضعيفة أو الغياب أو ترك الشغل", points: 2 }], model: "Work specialization divides a job into smaller tasks performed by different people. Repetition can help workers become efficient, so productivity may rise at first. When specialization becomes excessive, boredom, fatigue, stress, poor quality, absenteeism, and turnover can outweigh those gains and lower productivity.", modelAr: "التخصص بيقسم المهمة لمهام أصغر بينفذها أشخاص مختلفين. التكرار ممكن يزود الكفاءة فترتفع الإنتاجية في الأول. لكن لما التخصص يزيد، الملل والإجهاد والضغط وضعف الجودة والغياب وترك الشغل ممكن يغلبوا المكاسب ويقللوا الإنتاجية." },
-      { text: "Name the five forms of departmentalization and explain how each groups work.", ar: "اذكر أنواع تقسيم الإدارات الخمسة واشرح أساس التجميع في كل نوع.", rubric: [{ en: "Explains functional and geographical grouping", ar: "يشرح التقسيم الوظيفي والجغرافي", points: 2 }, { en: "Explains product and process grouping", ar: "يشرح التقسيم حسب المنتج وحسب العملية", points: 2 }, { en: "Explains customer grouping", ar: "يشرح التقسيم حسب العميل", points: 1 }], model: "Functional grouping organizes jobs by business function. Geographical grouping uses territory. Product grouping follows product lines. Process grouping follows the stages or flow of work. Customer grouping organizes jobs around customer types and needs.", modelAr: "الوظيفي حسب وظيفة الشغل. الجغرافي حسب المنطقة. حسب المنتج حسب خطوط المنتجات. حسب العملية حسب مراحل سير الشغل. وحسب العميل حسب نوع العملاء واحتياجاتهم." },
-      { text: "Differentiate authority, responsibility, unity of command, and the chain of command.", ar: "فرّق بين السلطة والمسؤولية ووحدة الأمر وسلسلة القيادة.", rubric: [{ en: "Defines authority and responsibility correctly", ar: "يعرّف السلطة والمسؤولية بشكل صحيح", points: 2 }, { en: "Explains one boss per employee and the reporting line", ar: "يوضح الرئيس الواحد لكل موظف وخط التبعية", points: 2 }], model: "Authority is the right to give orders. Responsibility is the obligation to perform assigned duties. Unity of command means each employee has one boss. The chain of command is the continuous line of authority that shows who reports to whom throughout the organization.", modelAr: "السلطة هي حق إصدار الأوامر، والمسؤولية التزام تنفيذ المهام. وحدة الأمر معناها إن لكل موظف رئيس واحد. سلسلة القيادة هي خط السلطة اللي بيوضح مين بيرفع تقاريره لمين في المنظمة." },
-      { text: "What is span of control? Describe four factors that can affect it.", ar: "يعني إيه مدى الإشراف؟ واشرح أربعة عوامل ممكن تأثر عليه.", rubric: [{ en: "Defines span as the number of employees a manager can effectively supervise", ar: "يعرّف مدى الإشراف بعدد الموظفين اللي المدير يتابعهم بفعالية", points: 2 }, { en: "Explains at least four relevant factors", ar: "يشرح أربعة عوامل مناسبة على الأقل", points: 3 }], model: "Span of control is the number of employees a manager can effectively and efficiently supervise. It can be affected by the manager’s skills, employee characteristics, the nature and complexity of the work, task similarity, physical proximity, task standardization, information-system sophistication, organizational culture, and the manager’s style.", modelAr: "مدى الإشراف هو عدد الموظفين اللي المدير يقدر يشرف عليهم بفعالية وكفاءة. بيتأثر بمهارات المدير، وخصائص الموظفين، وطبيعة وتعقيد الشغل، وتشابه المهام، والقرب المكاني، وتوحيد المهام، ونظام المعلومات، والثقافة التنظيمية، وأسلوب المدير." },
-      { text: "Compare centralization and decentralization, and explain employee empowerment.", ar: "قارن بين المركزية واللامركزية واشرح تمكين الموظفين.", rubric: [{ en: "Explains where decisions are concentrated in centralization and decentralization", ar: "يوضح مكان اتخاذ القرار في المركزية واللامركزية", points: 2 }, { en: "Connects empowerment to greater employee decision-making authority", ar: "يربط التمكين بزيادة صلاحية الموظف في القرار", points: 2 }], model: "Centralization concentrates decisions at upper levels. Decentralization pushes decisions to managers closer to the action. Employee empowerment gives employees more authority to make decisions about their work, which is consistent with distributing decision-making downward.", modelAr: "المركزية بتركز القرار فوق، واللامركزية بتنقله لمديرين أقرب للتنفيذ. تمكين الموظف بيديله صلاحية أكبر ياخد قرارات تخص شغله، وده يتماشى مع توزيع القرار للمستويات الأقرب." },
-      { text: "Define formalization and contrast high and low formalization.", ar: "عرّف الرسمية وقارن بين الرسمية العالية والمنخفضة.", rubric: [{ en: "Defines formalization as standardization and rule-guided behavior", ar: "يعرّف الرسمية بتوحيد الوظائف وتوجيه السلوك بالقواعد", points: 2 }, { en: "Contrasts discretion and constraints at high versus low levels", ar: "يفرق بين القيود وحرية التصرف في المستويين", points: 2 }], model: "Formalization is the degree to which jobs are standardized and employee behavior is guided by rules. High formalization means more rules and less discretion. Low formalization means fewer constraints and more room for employees to use judgment.", modelAr: "الرسمية هي مدى توحيد الوظائف وتوجيه السلوك بالقواعد. الرسمية العالية فيها قواعد أكتر وحرية أقل. الرسمية المنخفضة فيها قيود أقل ومساحة أكبر للموظف يستخدم تقديره." },
-      { text: "Compare mechanistic and organic structures using at least four design features.", ar: "قارن بين الهيكل الميكانيكي والعضوي باستخدام أربعة عناصر تصميم على الأقل.", rubric: [{ en: "Describes mechanistic structure with rigidity, specialization, hierarchy, centralization, or formalization", ar: "يوصف الميكانيكي بالجمود أو التخصص أو التسلسل أو المركزية أو الرسمية", points: 2 }, { en: "Describes organic structure with flexibility, teams, open communication, decentralization, or low formalization", ar: "يوصف العضوي بالمرونة أو الفرق أو التواصل المفتوح أو اللامركزية أو الرسمية الأقل", points: 2 }], model: "Mechanistic structures are more rigid, with high specialization, clear hierarchy, narrower spans, centralization, and high formalization. Organic structures are more flexible, using cross-functional teams, open communication, wider spans, decentralization, and fewer rules.", modelAr: "الميكانيكي أكثر ثباتًا، وفيه تخصص وتسلسل قيادة واضح ومدى إشراف أضيق ومركزية ورسمية عالية. العضوي أكثر مرونة، وبيعتمد على فرق متعددة التخصصات وتواصل مفتوح ومدى أوسع ولامركزية وقواعد أقل." },
-      { text: "Describe the simple, functional, and divisional traditional designs.", ar: "اشرح الهياكل التقليدية البسيطة والوظيفية والقسمية.", rubric: [{ en: "Describes the simple design", ar: "يشرح الهيكل البسيط", points: 1 }, { en: "Describes functional departments", ar: "يشرح الهيكل الوظيفي", points: 1 }, { en: "Describes separate divisions and their autonomy", ar: "يشرح الأقسام المنفصلة واستقلاليتها", points: 2 }], model: "A simple structure has low departmentalization, a wide span of control, and centralized authority. A functional structure groups departments by function, such as operations or finance. A divisional structure creates separate business units with limited autonomy.", modelAr: "الهيكل البسيط فيه تقسيم إدارات قليل ومدى إشراف واسع وسلطة مركزية. الوظيفي بيجمع الإدارات حسب التخصص زي العمليات أو المالية. والقسمي بيعمل وحدات أعمال منفصلة باستقلالية محدودة." },
-      { text: "Explain team, matrix/project, and virtual/network designs, including one distinctive feature of each.", ar: "اشرح هياكل الفرق والمصفوفي/المشروعات والافتراضي/الشبكي، واذكر سمة مميزة لكل واحد.", rubric: [{ en: "Explains team structure and work groups", ar: "يشرح هيكل الفرق ومجموعات العمل", points: 1 }, { en: "Explains matrix/project dual authority", ar: "يشرح ازدواج السلطة في المصفوفي أو هيكل المشروعات", points: 2 }, { en: "Explains a small core with outside specialists in virtual/network design", ar: "يشرح الفريق الأساسي الصغير والمتخصصين الخارجيين في الهيكل الافتراضي", points: 2 }], model: "Team structures use work groups or self-managed teams. Matrix/project structures assign specialists to projects and can create dual authority. Virtual/network organizations keep a small core of full-time employees and bring in outside specialists as needed.", modelAr: "هيكل الفرق بيعتمد على مجموعات شغل أو فرق بتدير نفسها. المصفوفي/المشروعات بيجمع متخصصين في مشروعات وممكن يعمل خطّي سلطة. الافتراضي/الشبكي عنده فريق دائم صغير وبيستعين بمتخصصين من بره وقت الحاجة." },
-      { text: "A growing company wants fewer rules and faster decisions close to its customers. Which design choices could support that direction, and why?", ar: "شركة بتكبر وعايزة قواعد أقل وقرارات أسرع قريبة من العملاء. إيه اختيارات التصميم اللي ممكن تساعدها وليه؟", rubric: [{ en: "Connects decentralization to decisions closer to action or customers", ar: "يربط اللامركزية بقرارات أقرب للتنفيذ أو العملاء", points: 2 }, { en: "Connects low formalization and/or organic teams to flexibility", ar: "يربط الرسمية الأقل أو الفرق العضوية بالمرونة", points: 2 }, { en: "Uses a relevant structure or departmentalization example", ar: "يستخدم مثال مناسب لهيكل أو تقسيم إدارات", points: 1 }], model: "Decentralization can move decisions closer to employees who understand local customer needs. Lower formalization gives them more discretion, while an organic structure can support cross-functional teamwork and open communication. Customer departmentalization may also help the company focus teams on distinct customer needs.", modelAr: "اللامركزية بتقرب القرار من الموظفين اللي فاهمين احتياجات العملاء المحلية. والرسمية الأقل بتديهم مساحة تصرف أكبر، والهيكل العضوي بيساعد على تعاون فرق مختلفة وتواصل مفتوح. كمان التقسيم حسب العميل ممكن يركز الفرق على احتياجات فئات مختلفة." }
+      {
+        text: "Define organizing, organizational structure, and organizational design. Then list the six key elements of organizational design.",
+        rubric: [
+          { text: "Defines organizing as arranging and structuring work to accomplish goals.", points: 1 },
+          { text: "Defines organizational structure as the formal arrangement of jobs.", points: 1 },
+          { text: "Defines organizational design as decisions about how to structure the organization.", points: 1 },
+          { text: "Lists all six elements: work specialization, departmentalization, chain of command, span of control, centralization/decentralization, and formalization.", points: 3 }
+        ],
+        model: "Organizing is the process of arranging and structuring work to accomplish organizational goals. Organizational structure is the formal arrangement of jobs within an organization. Organizational design is the process of deciding how to structure the organization. It involves six key elements: work specialization, departmentalization, the chain of command, span of control, centralization or decentralization, and formalization.",
+        keywords: [
+          { en: "organizing", ar: "التنظيم" },
+          { en: "organizational structure", ar: "الهيكل التنظيمي" },
+          { en: "organizational design", ar: "التصميم التنظيمي" },
+          { en: "work specialization", ar: "التخصص في العمل" },
+          { en: "departmentalization", ar: "تقسيم الإدارات" },
+          { en: "chain of command", ar: "سلسلة القيادة" },
+          { en: "span of control", ar: "مدى الإشراف" },
+          { en: "formalization", ar: "الرسمية" }
+        ]
+      },
+      {
+        text: "Explain the purposes of organizing.",
+        rubric: [
+          { text: "Says organizing divides work into specific jobs and departments.", points: 1 },
+          { text: "Mentions assigning tasks and responsibilities.", points: 1 },
+          { text: "Mentions coordinating diverse tasks.", points: 1 },
+          { text: "Mentions clustering jobs into units.", points: 1 },
+          { text: "Mentions establishing relationships and lines of authority.", points: 1 },
+          { text: "Mentions allocating and deploying resources.", points: 1 }
+        ],
+        model: "Organizing divides work into specific jobs and departments. It assigns tasks and responsibilities to the people who will do the work. It coordinates diverse tasks so that efforts fit together. It clusters jobs into manageable units, establishes relationships and clear lines of authority, and allocates and deploys resources where they are needed.",
+        keywords: [
+          { en: "divide work", ar: "تقسيم الشغل" },
+          { en: "assign tasks", ar: "توزيع المهام" },
+          { en: "coordinate", ar: "التنسيق" },
+          { en: "cluster jobs", ar: "تجميع الوظائف" },
+          { en: "authority lines", ar: "خطوط السلطة" },
+          { en: "allocate resources", ar: "تخصيص الموارد" }
+        ]
+      },
+      {
+        text: "Explain work specialization, its benefits, the productivity curve, and the risks of overspecialization.",
+        rubric: [
+          { text: "Defines specialization as dividing tasks into separate jobs performed by different people.", points: 2 },
+          { text: "Mentions benefits such as efficiency, productivity, or improved quality.", points: 1 },
+          { text: "Explains that productivity rises at first and then falls after a point.", points: 2 },
+          { text: "Lists human diseconomies such as boredom, fatigue, stress, poor quality, absenteeism, or turnover.", points: 2 }
+        ],
+        model: "Work specialization is the degree to which tasks are divided into separate jobs, with each step completed by a different person. It can raise efficiency, productivity, and quality. The productivity curve shows gains at first, but after a point more specialization lowers productivity because of human diseconomies: boredom, fatigue, stress, poor quality, absenteeism, and higher turnover.",
+        keywords: [
+          { en: "work specialization", ar: "التخصص في العمل" },
+          { en: "separate jobs", ar: "وظائف منفصلة" },
+          { en: "productivity curve", ar: "منحنى الإنتاجية" },
+          { en: "human diseconomies", ar: "المشاكل البشرية للتخصص" },
+          { en: "boredom and fatigue", ar: "الملل والإجهاد" },
+          { en: "turnover", ar: "دوران العاملين" }
+        ]
+      },
+      {
+        text: "Name the five types of departmentalization and explain the basis of each one.",
+        rubric: [
+          { text: "Functional: grouping by the functions performed.", points: 1 },
+          { text: "Geographical: grouping by territory or geography.", points: 1 },
+          { text: "Product: grouping by product line.", points: 1 },
+          { text: "Process: grouping by product or customer flow.", points: 1 },
+          { text: "Customer: grouping by the type of customer and their needs.", points: 1 }
+        ],
+        model: "Functional departmentalization groups jobs by the functions performed, such as operations, finance, or marketing. Geographical departmentalization groups jobs by territory or geography. Product departmentalization groups jobs by product line. Process departmentalization groups jobs by product or customer flow. Customer departmentalization groups jobs by the type of customer and their needs.",
+        keywords: [
+          { en: "functional", ar: "حسب الوظيفة" },
+          { en: "geographical", ar: "حسب الجغرافيا" },
+          { en: "product", ar: "حسب المنتج" },
+          { en: "process", ar: "حسب العملية" },
+          { en: "customer", ar: "حسب العميل" },
+          { en: "product or customer flow", ar: "مسار المنتج أو العميل" }
+        ]
+      },
+      {
+        text: "Explain the chain of command, authority, responsibility, and unity of command.",
+        rubric: [
+          { text: "Defines the chain of command as the continuous line of authority from top to bottom.", points: 2 },
+          { text: "Defines authority as the right to give orders.", points: 1 },
+          { text: "Defines responsibility as the obligation to perform assigned work.", points: 1 },
+          { text: "Explains unity of command as one boss per employee.", points: 1 }
+        ],
+        model: "The chain of command is the continuous line of authority that extends from the top of the organization to its lowest levels and clarifies who reports to whom. Authority is the right of a manager to give orders. Responsibility is the obligation to perform the assigned work. Unity of command means that each employee should have only one boss, which keeps accountability clear.",
+        keywords: [
+          { en: "chain of command", ar: "سلسلة القيادة" },
+          { en: "line of authority", ar: "خط السلطة" },
+          { en: "authority", ar: "السلطة" },
+          { en: "responsibility", ar: "المسؤولية" },
+          { en: "unity of command", ar: "وحدة الأمر" },
+          { en: "one boss", ar: "مدير واحد" }
+        ]
+      },
+      {
+        text: "Define span of control and explain the factors that affect how wide it can be.",
+        rubric: [
+          { text: "Defines span of control as the number of employees a manager can effectively and efficiently supervise.", points: 2 },
+          { text: "Mentions the manager's skills and abilities and employee characteristics.", points: 1 },
+          { text: "Mentions work characteristics, task similarity, or task complexity.", points: 1 },
+          { text: "Mentions physical proximity or task standardization.", points: 1 },
+          { text: "Mentions information-system sophistication or organizational culture and manager's style.", points: 1 }
+        ],
+        model: "Span of control is the number of employees a manager can effectively and efficiently supervise. Its width depends on the manager's skills and abilities, employee characteristics, work characteristics, and task similarity or complexity. It is also affected by physical proximity, task standardization, the sophistication of the information system, and the organization's culture and the manager's style.",
+        keywords: [
+          { en: "span of control", ar: "مدى الإشراف" },
+          { en: "manager's skills", ar: "مهارات المدير" },
+          { en: "employee characteristics", ar: "خصائص الموظفين" },
+          { en: "task complexity", ar: "تعقيد المهام" },
+          { en: "physical proximity", ar: "القرب المكاني" },
+          { en: "standardization", ar: "توحيد المهام" },
+          { en: "information systems", ar: "نظم المعلومات" }
+        ]
+      },
+      {
+        text: "Compare centralization and decentralization, and explain employee empowerment.",
+        rubric: [
+          { text: "Defines centralization as decisions concentrated at upper levels.", points: 2 },
+          { text: "Defines decentralization as decisions pushed to managers closest to the action.", points: 2 },
+          { text: "Defines empowerment as increasing employees' decision-making authority.", points: 1 },
+          { text: "Connects each choice to a suitable situation, such as simple/stable versus large/changing organizations.", points: 1 }
+        ],
+        model: "Centralization concentrates decision making at upper levels of the organization. It can suit simple organizations in stable environments. Decentralization pushes decisions down to managers closest to the action and can suit large organizations in changing environments. Employee empowerment increases employees' decision-making authority, so it supports decentralization.",
+        keywords: [
+          { en: "centralization", ar: "المركزية" },
+          { en: "decentralization", ar: "اللامركزية" },
+          { en: "decision making", ar: "اتخاذ القرار" },
+          { en: "upper levels", ar: "المستويات العليا" },
+          { en: "empowerment", ar: "تمكين الموظفين" },
+          { en: "authority", ar: "السلطة" }
+        ]
+      },
+      {
+        text: "Explain formalization, then compare mechanistic and organic organizational structures.",
+        rubric: [
+          { text: "Defines formalization as the degree to which jobs are standardized and behavior is guided by rules.", points: 2 },
+          { text: "Describes mechanistic structures: high specialization, rigid departmentalization, clear chain of command, narrow span, centralization, high formalization.", points: 2 },
+          { text: "Describes organic structures: cross-functional teams, free information flow, wide span, decentralization, low formalization.", points: 2 }
+        ],
+        model: "Formalization is the degree to which jobs are standardized and behavior is guided by rules. A mechanistic structure has high specialization, rigid departmentalization, a clear chain of command, narrow spans of control, centralization, and high formalization. An organic structure is more flexible: it uses cross-functional and cross-hierarchical teams, free information flow, wide spans of control, decentralization, and low formalization.",
+        keywords: [
+          { en: "formalization", ar: "الرسمية" },
+          { en: "standardized jobs", ar: "وظائف موحدة" },
+          { en: "mechanistic", ar: "الهيكل الميكانيكي" },
+          { en: "organic", ar: "الهيكل العضوي" },
+          { en: "cross-functional teams", ar: "فرق متعددة الوظائف" },
+          { en: "decentralization", ar: "اللامركزية" }
+        ]
+      },
+      {
+        text: "Describe the three traditional organizational designs: simple, functional, and divisional.",
+        rubric: [
+          { text: "Simple: low departmentalization, wide span, centralized authority, little formalization.", points: 2 },
+          { text: "Functional: groups activities by the functions performed.", points: 2 },
+          { text: "Divisional: separates the organization into business units with limited autonomy.", points: 2 }
+        ],
+        model: "A simple structure has low departmentalization, wide spans of control, centralized authority, and little formalization; it is common in small organizations. A functional structure groups activities by the functions performed, such as operations, finance, marketing, and human resources. A divisional structure separates the organization into business units with limited autonomy.",
+        keywords: [
+          { en: "simple structure", ar: "الهيكل البسيط" },
+          { en: "functional structure", ar: "الهيكل الوظيفي" },
+          { en: "divisional structure", ar: "الهيكل التقسيمي" },
+          { en: "business units", ar: "وحدات الأعمال" },
+          { en: "limited autonomy", ar: "استقلالية محدودة" },
+          { en: "centralized authority", ar: "سلطة مركزية" }
+        ]
+      },
+      {
+        text: "Describe the contemporary organizational designs: team, matrix/project, and virtual/network/modular. Then explain what makes a structure effective.",
+        rubric: [
+          { text: "Team structure: work groups or self-managed teams.", points: 2 },
+          { text: "Matrix/project structure: specialists work on projects and may have dual authority.", points: 2 },
+          { text: "Virtual/network/modular structure: a small core plus outside specialists.", points: 2 },
+          { text: "Says an effective structure helps achieve goals efficiently and needs coordination.", points: 1 }
+        ],
+        model: "A team structure organizes work around work groups or self-managed teams. A matrix or project structure assigns specialists to projects, which can create dual authority. A virtual, network, or modular structure keeps a small core and brings in outside specialists. An effective structure helps the organization achieve its goals efficiently, but it still depends on coordination and integration.",
+        keywords: [
+          { en: "team structure", ar: "هيكل الفرق" },
+          { en: "self-managed teams", ar: "فرق تدير نفسها" },
+          { en: "matrix structure", ar: "الهيكل المصفوفي" },
+          { en: "project structure", ar: "هيكل المشروعات" },
+          { en: "dual authority", ar: "سلطة مزدوجة" },
+          { en: "virtual/network structure", ar: "الهيكل الافتراضي/الشبكي" },
+          { en: "outside specialists", ar: "متخصصون من خارج المنظمة" }
+        ]
+      }
     ]
   },
   {
-    id: "chapter-18", chapter: 18, title: { en: "Monitoring and Controlling", ar: "المراقبة والرقابة" }, subtitle: { en: "Measure performance, compare it, and act", ar: "قيس الأداء، قارنه، وخد الإجراء المناسب" }, icon: "◉",
-    source: { en: "Chapter 18 illustrated notes", ar: "ملخصات Chapter 18 المصوّرة" },
+    id: "chapter-18",
+    chapter: 18,
+    titleEn: "Monitoring and Controlling",
+    titleAr: "المراقبة والرقابة",
+    subtitleEn: "Measure performance, compare it with standards, and act.",
+    subtitleAr: "قِيس الأداء، قارنه بالمعايير، واتصرف.",
+    icon: "control",
+    source: "Chapter 18 — lecture slides and illustrated notes",
     tf: [
-      { text: "Controlling monitors activities to check that they are being accomplished as planned and corrects significant deviations.", ar: "الرقابة بتتابع الأنشطة علشان تتأكد إنها ماشية حسب الخطة وتعالج الانحرافات المهمة.", answer: true, explain: "This is the definition of controlling in the chapter notes.", expAr: "ده تعريف الرقابة في ملخص الفصل." },
-      { text: "The final step of control is measuring actual performance before comparing it with a standard.", ar: "هدف الرقابة إن الأنشطة تساعد المنظمة توصل لأهدافها.", answer: false, explain: "Measuring is the first step, followed by comparison and then action. Control as a whole helps activities support organizational goals.", expAr: "القياس هو الخطوة الأولى، بعده المقارنة ثم الإجراء. والرقابة عمومًا بتساعد الأنشطة تحقق أهداف المنظمة." },
-      { text: "The first control step is taking corrective action, followed by measuring performance.", ar: "أول خطوة في الرقابة هي الإجراء التصحيحي، وبعدها قياس الأداء.", answer: false, explain: "The correct order is measuring actual performance, comparing it with a standard, then taking action.", expAr: "الترتيب الصحيح: قياس الأداء الفعلي، مقارنته بالمعيار، وبعدها اتخاذ إجراء." },
-      { text: "The three basic control steps are measuring, comparing, and taking action.", ar: "خطوات الرقابة الأساسية هي القياس والمقارنة واتخاذ إجراء.", answer: true, explain: "These are the three steps shown in the chapter material.", expAr: "دي الخطوات التلاتة اللي في المادة." },
-      { text: "The four measurement methods listed are statistical, oral, and written reports only.", ar: "الملاحظة الشخصية والتقارير الإحصائية والشفهية والمكتوبة طرق لقياس الأداء.", answer: false, explain: "Personal observation is also a listed method, so the list is incomplete.", expAr: "الملاحظة الشخصية كمان طريقة مذكورة، فالقائمة هنا ناقصة." },
-      { text: "Employee satisfaction, turnover, and absenteeism are financial measures rather than employee measures.", ar: "ممكن قياس رضا الموظفين ودورانهم وغيابهم كمؤشرات مرتبطة بالموظفين.", answer: false, explain: "They are employee measures. Budgets and costs are examples of financial measures.", expAr: "دي مقاييس موظفين. الميزانيات والتكاليف أمثلة لمقاييس مالية." },
-      { text: "Budgets, costs, output, and sales can be used as performance measures.", ar: "الميزانيات والتكاليف والإنتاج والمبيعات ممكن تستخدم كمقاييس أداء.", answer: true, explain: "The notes include budgets and costs as well as output and sales among things managers measure.", expAr: "الملخص بيذكر الميزانيات والتكاليف والإنتاج والمبيعات ضمن الحاجات اللي المدير يقيسها." },
-      { text: "Comparing actual performance with a standard does not show the degree of variation.", ar: "مقارنة الأداء الفعلي بالمعيار بتساعد في تحديد حجم الانحراف.", answer: false, explain: "The comparison determines how much actual performance varies from the standard.", expAr: "المقارنة بتحدد مقدار اختلاف الأداء الفعلي عن المعيار." },
-      { text: "The significance of a variation depends only on whether performance is above or below the standard.", ar: "أهمية الانحراف بتعتمد بس على إذا كان الأداء أعلى أو أقل من المعيار.", answer: false, explain: "Managers also consider the acceptable range and the size of the variation, along with its direction.", expAr: "المدير بيراعي كمان المدى المقبول وحجم الانحراف، مش اتجاهه بس." },
-      { text: "A budget or forecast cannot help establish an acceptable range of variation.", ar: "الميزانية أو التوقع ممكن يساعدوا في تحديد المدى المقبول للانحراف.", answer: false, explain: "The notes describe the acceptable range as being based on a forecast or budget.", expAr: "الملخص بيوضح إن المدى المقبول ممكن يتحدد حسب التوقع أو الميزانية." },
-      { text: "A manager should always take corrective action, even when a deviation is insignificant.", ar: "المدير ممكن ما ياخدش إجراء لو الانحراف غير مهم.", answer: false, explain: "Doing nothing may be appropriate if the deviation is insignificant.", expAr: "ممكن عدم اتخاذ إجراء لو الانحراف غير مهم." },
-      { text: "Immediate corrective action locates and corrects the underlying source of a problem.", ar: "الإجراء الفوري بيدور على المصدر الأساسي للمشكلة وبيعالجه.", answer: false, explain: "Immediate corrective action fixes the problem at once. Basic corrective action investigates and corrects its source.", expAr: "الإجراء الفوري بيصلح المشكلة حالًا. الإجراء الأساسي بيدور على السبب وبيعالجه." },
-      { text: "Basic corrective action seeks to locate and correct the source of a performance problem.", ar: "الإجراء التصحيحي الأساسي بيدور على سبب مشكلة الأداء وبيعالجه.", answer: true, explain: "Basic corrective action addresses the root source rather than only the immediate symptom.", expAr: "الإجراء الأساسي بيعالج السبب الجذري، مش العرض الفوري بس." },
-      { text: "Correcting actual performance may involve changing strategy, training, redesigning jobs, or changing compensation.", ar: "تصحيح الأداء ممكن يشمل تغيير الاستراتيجية أو التدريب أو إعادة تصميم الوظائف أو تغيير التعويضات.", answer: true, explain: "These are examples of managerial actions listed in the notes.", expAr: "دي أمثلة لإجراءات إدارية مذكورة في الملخص." },
-      { text: "Managers should always change actual performance, even when the performance standard itself is unrealistic.", ar: "لازم المدير يغيّر الأداء الفعلي دايمًا، حتى لو معيار الأداء نفسه غير واقعي.", answer: false, explain: "If a standard is unrealistic, unfair, or unachievable, revising the standard may be the appropriate action.", expAr: "لو المعيار غير واقعي أو غير عادل أو مستحيل، ممكن الإجراء المناسب هو مراجعة المعيار نفسه." },
-      { text: "A manager should never revise a standard, even when it is unrealistic or unachievable.", ar: "المدير ممكن يراجع المعايير اللي محددة أعلى أو أقل من اللازم.", answer: false, explain: "Managers can revise standards that are unrealistic, unfair, or unachievable, including goals set too high or too low.", expAr: "المدير يقدر يراجع المعيار غير الواقعي أو غير العادل أو المستحيل، وكمان الهدف العالي أو الواطي زيادة." },
-      { text: "Performance is the end result of an activity.", ar: "الأداء هو النتيجة النهائية لنشاط.", answer: true, explain: "That is the definition of performance in the notes.", expAr: "ده تعريف الأداء في الملخص." },
-      { text: "Organizational performance is the accumulated end result of all the organization’s work processes and activities.", ar: "الأداء التنظيمي هو المحصلة النهائية لكل عمليات وأنشطة المنظمة.", answer: true, explain: "Organizational performance combines the results of the organization’s work processes and activities.", expAr: "الأداء التنظيمي بيجمع نتائج عمليات وأنشطة المنظمة كلها." },
-      { text: "Feedforward control tries to prevent anticipated problems before they occur.", ar: "الرقابة الاستباقية بتحاول تمنع المشكلات المتوقعة قبل ما تحصل.", answer: true, explain: "Feedforward control takes place before work and aims to prevent problems.", expAr: "الرقابة الاستباقية بتحصل قبل الشغل وهدفها منع المشكلات." },
-      { text: "Inspecting materials before production is an example of feedback control.", ar: "فحص الخامات قبل الإنتاج مثال على الرقابة اللاحقة.", answer: false, explain: "Checking inputs before production is feedforward control because it happens before the activity.", expAr: "فحص المدخلات قبل الإنتاج رقابة استباقية لأنها بتحصل قبل النشاط." },
-      { text: "Concurrent control takes place while an activity is in progress.", ar: "الرقابة المتزامنة بتحصل أثناء تنفيذ النشاط.", answer: true, explain: "Direct supervision during work is a common example of concurrent control.", expAr: "الإشراف المباشر أثناء الشغل مثال شائع للرقابة المتزامنة." },
-      { text: "Feedback control takes place after an activity is completed.", ar: "الرقابة اللاحقة بتحصل بعد ما النشاط يخلص.", answer: true, explain: "Feedback uses results after the work is done, such as a review of reports.", expAr: "الرقابة اللاحقة بتستخدم النتائج بعد انتهاء الشغل، زي مراجعة التقارير." },
-      { text: "Feedback can inform managers about planning effectiveness and may motivate employees.", ar: "الرقابة اللاحقة ممكن توضح للمدير فاعلية التخطيط وتحفز الموظفين.", answer: true, explain: "These are two advantages of feedback control listed in the material.", expAr: "دي ميزتين للرقابة اللاحقة مذكورين في المادة." },
-      { text: "Control is useful only after a project ends and cannot be used while work is underway.", ar: "الرقابة مفيدة بس بعد انتهاء المشروع ومش ممكن استخدامها أثناء الشغل.", answer: false, explain: "Concurrent control operates during work, and feedforward control can act before it begins.", expAr: "الرقابة المتزامنة بتحصل أثناء الشغل، والاستباقية ممكن تحصل قبل ما يبدأ." },
-      { text: "The direction of a variation can show whether results are above or below the expected standard.", ar: "اتجاه الانحراف بيوضح إذا كانت النتائج أعلى ولا أقل من المعيار المتوقع.", answer: true, explain: "The comparison considers whether performance is over or under the standard, as well as the variation’s size.", expAr: "المقارنة بتشوف الأداء أعلى ولا أقل من المعيار، وكمان حجم الفرق." }
+      {
+        text: "Controlling is the process of monitoring activities, ensuring they are accomplished as planned, and correcting significant deviations.",
+        answer: true,
+        explain: "That is the chapter's definition: monitor activities, make sure they are accomplished as planned, and correct significant deviations.",
+        explainAr: "ده تعريف الرقابة: متابعة الأنشطة والتأكد إنها بتتم زي ما اتخطط، وتصحيح أي انحرافات مهمة."
+      },
+      {
+        text: "The purpose of control is to ensure that activities are completed in ways that lead to the accomplishment of organizational goals.",
+        answer: true,
+        explain: "Control keeps activities aligned with plans so that organizational goals are achieved.",
+        explainAr: "هدف الرقابة إن الأنشطة تتم بطريقة توصّل المنظمة لأهدافها، يعني بتخلي التنفيذ ماشي في اتجاه الخطة."
+      },
+      {
+        text: "Control alone guarantees goal achievement, so planning is not needed.",
+        answer: false,
+        explain: "Control checks performance against plans and standards. Without planning there are no standards to compare against, so control cannot work alone.",
+        explainAr: "الرقابة بتقارن الأداء بالخطط والمعايير. من غير تخطيط مفيش معيار تقارن بيه، فالرقابة لوحدها مش كفاية."
+      },
+      {
+        text: "The control process begins with taking corrective action, then measures performance, and finally compares it with a standard.",
+        answer: false,
+        explain: "The order is measuring actual performance, comparing it with a standard, and then taking managerial action.",
+        explainAr: "ترتيب العملية الصح: قياس الأداء الفعلي، ثم مقارنته بالمعيار، وبعدها اتخاذ الإجراء الإداري. الجملة عكست الترتيب."
+      },
+      {
+        text: "Measuring actual performance is the final step of the control process.",
+        answer: false,
+        explain: "Measuring actual performance is the first step. Comparing and taking action come after it.",
+        explainAr: "قياس الأداء الفعلي هو أول خطوة، مش الأخيرة. بعده المقارنة بالمعيار ثم اتخاذ الإجراء."
+      },
+      {
+        text: "Comparing actual performance with a standard comes before measuring performance.",
+        answer: false,
+        explain: "A manager must measure actual performance before it can be compared with a standard.",
+        explainAr: "لازم المدير يقيس الأداء الفعلي الأول، وبعدين يقدر يقارنه بالمعيار. المقارنة مش قبل القياس."
+      },
+      {
+        text: "Taking managerial action is the third step of the control process.",
+        answer: true,
+        explain: "After measuring and comparing, the manager takes action to correct deviations or revise inadequate standards.",
+        explainAr: "بعد القياس والمقارنة، المدير بياخد إجراء لتصحيح الانحرافات أو تعديل المعايير غير المناسبة."
+      },
+      {
+        text: "Oral reports are not a valid way to measure actual performance.",
+        answer: false,
+        explain: "Managers can measure performance through personal observation, statistical reports, oral reports, and written reports.",
+        explainAr: "المدير يقدر يقيس الأداء بالملاحظة الشخصية، التقارير الإحصائية، التقارير الشفهية، والتقارير المكتوبة. الشفهية طريقة معتمدة."
+      },
+      {
+        text: "What managers measure can include employee satisfaction, turnover, absenteeism, budgets, costs, output, and sales.",
+        answer: true,
+        explain: "Employee measures include satisfaction, turnover, and absenteeism; financial and output measures include budgets, costs, output, and sales.",
+        explainAr: "القياس ممكن يشمل رضا الموظفين ودورانهم وغيابهم، وكمان الموازنات والتكاليف والإنتاج والمبيعات."
+      },
+      {
+        text: "Employee satisfaction, turnover, and absenteeism are financial measures.",
+        answer: false,
+        explain: "They are employee measures. Budgets and costs are examples of financial measures.",
+        explainAr: "دي مقاييس خاصة بالموظفين. أما الموازنات والتكاليف فهي أمثلة على المقاييس المالية."
+      },
+      {
+        text: "Written reports are one way managers can measure actual performance.",
+        answer: true,
+        explain: "Written reports are one of the four measurement methods, along with personal observation, statistical reports, and oral reports.",
+        explainAr: "التقارير المكتوبة واحدة من أربع طرق للقياس، مع الملاحظة الشخصية والتقارير الإحصائية والشفهية."
+      },
+      {
+        text: "Only the size of a variation matters; its direction never matters.",
+        answer: false,
+        explain: "The significance of a variation depends on the acceptable range and on both the size and direction of the deviation, whether it is over or under the standard.",
+        explainAr: "أهمية الانحراف بتعتمد على المدى المقبول، وعلى حجم الانحراف واتجاهه: زيادة عن المعيار ولا أقل منه. الاتجاه مهم برضه."
+      },
+      {
+        text: "An acceptable range of variation is always exactly zero.",
+        answer: false,
+        explain: "Managers usually allow an acceptable range, such as plus or minus 10 percent from the standard or budget.",
+        explainAr: "الإدارة عادةً بتسمح بمدى مقبول للانحراف، زي ±10% عن المعيار أو الموازنة. مش لازم يكون صفر."
+      },
+      {
+        text: "A manager should do nothing only when the deviation is insignificant.",
+        answer: true,
+        explain: "Doing nothing is appropriate only when the variation is within the acceptable range or otherwise insignificant.",
+        explainAr: "عدم التصرف مناسب بس لما الانحراف يكون بسيط أو داخل المدى المقبول."
+      },
+      {
+        text: "Immediate corrective action fixes the problem at once.",
+        answer: true,
+        explain: "Immediate corrective action addresses the problem right away, without waiting to find its source.",
+        explainAr: "الإجراء التصحيحي الفوري بيحل المشكلة على طول، من غير انتظار لحد ما يلاقي مصدرها."
+      },
+      {
+        text: "Basic corrective action only fixes the symptom and ignores the source of the problem.",
+        answer: false,
+        explain: "Basic corrective action looks beyond the symptom to locate and correct the source. Fixing only the immediate problem is immediate corrective action.",
+        explainAr: "الإجراء التصحيحي الأساسي بيدور على مصدر المشكلة ويصلحه. أما إصلاح المشكلة الظاهرة بس فهو الإجراء الفوري."
+      },
+      {
+        text: "Corrective action can include changing strategy, changing structure, changing compensation, training, redesigning jobs, or firing employees.",
+        answer: true,
+        explain: "These are the possible managerial actions listed for correcting actual performance.",
+        explainAr: "دي أمثلة للإجراءات اللي المدير ممكن ياخدها لتصحيح الأداء: تغيير الاستراتيجية أو الهيكل أو التعويضات، تدريب، إعادة تصميم الوظائف، أو فصل موظفين."
+      },
+      {
+        text: "Corrective action never includes training or job redesign.",
+        answer: false,
+        explain: "Training and redesigning jobs are possible corrective actions, along with changing strategy, structure, compensation, or firing employees.",
+        explainAr: "التدريب وإعادة تصميم الوظائف جزء من الإجراءات التصحيحية الممكنة، مع تغيير الاستراتيجية أو الهيكل أو التعويضات أو فصل الموظفين."
+      },
+      {
+        text: "A manager should revise the standard when it is unrealistic, unfair, or unachievable.",
+        answer: true,
+        explain: "Revising the standard is the right course when the standard itself is the problem, not the performance.",
+        explainAr: "لازم المدير يعدّل المعيار لو كان غير واقعي أو غير عادل أو مستحيل تحقيقه، لأن المشكلة هنا في المعيار نفسه مش في الأداء."
+      },
+      {
+        text: "Goals that were set too low or too high may need to be reset.",
+        answer: true,
+        explain: "Revising standards includes resetting goals that were too low or too high.",
+        explainAr: "تعديل المعايير بيشمل إعادة ضبط الأهداف اللي كانت منخفضة جدًا أو عالية جدًا."
+      },
+      {
+        text: "Performance is the end result of an activity.",
+        answer: true,
+        explain: "Performance is defined as the end result of an activity.",
+        explainAr: "الأداء هو النتيجة النهائية لنشاط معين."
+      },
+      {
+        text: "Organizational performance is the accumulated end results of all the organization's work processes and activities.",
+        answer: true,
+        explain: "Organizational performance combines the results of all work processes and activities, not just one activity.",
+        explainAr: "أداء المنظمة هو المحصلة النهائية لكل عمليات وأنشطة المنظمة، مش نتيجة نشاط واحد."
+      },
+      {
+        text: "Feedforward control prevents anticipated problems before they occur.",
+        answer: true,
+        explain: "Feedforward control acts before work begins so that anticipated problems are prevented.",
+        explainAr: "الرقابة الاستباقية بتشتغل قبل بداية الشغل، علشان تمنع المشاكل المتوقعة قبل ما تحصل."
+      },
+      {
+        text: "Designing quality into a product and requiring suppliers to conform to ISO 9002 are examples of feedforward control.",
+        answer: true,
+        explain: "Both examples prevent problems before production or delivery, which is feedforward control.",
+        explainAr: "تصميم الجودة في المنتج واشتراط مطابقة الموردين لـ ISO 9002 بيمنعوا المشاكل قبل الإنتاج أو التسليم، وده مثال للرقابة الاستباقية."
+      },
+      {
+        text: "ISO 9002 is an example of concurrent control.",
+        answer: false,
+        explain: "ISO 9002 is given as an example of feedforward control because it prevents problems before they occur.",
+        explainAr: "ISO 9002 مثال على الرقابة الاستباقية لأنها بتمنع المشاكل قبل حدوثها، مش رقابة متزامنة."
+      },
+      {
+        text: "Concurrent control takes place while an activity is in progress.",
+        answer: true,
+        explain: "Concurrent control happens during the work itself, so problems can be corrected as they arise.",
+        explainAr: "الرقابة المتزامنة بتحصل أثناء تنفيذ النشاط نفسه، فتقدر تصحح المشكلة وهي بتحصل."
+      },
+      {
+        text: "Concurrent control takes place only after an activity is finished.",
+        answer: false,
+        explain: "Concurrent control happens while the activity is in progress. Control after the activity is feedback control.",
+        explainAr: "المتزامنة بتحصل أثناء النشاط. أما اللي بتحصل بعد انتهاء النشاط فهي الرقابة اللاحقة (Feedback)."
+      },
+      {
+        text: "Direct supervision and management by walking around are examples of concurrent control.",
+        answer: true,
+        explain: "A manager who supervises work as it happens is using concurrent control.",
+        explainAr: "الإشراف المباشر والإدارة بالتجول بين الموظفين أمثلة على الرقابة المتزامنة، لأن المدير بيشرف على الشغل وهو بيتنفذ."
+      },
+      {
+        text: "Feedback control takes place before work begins.",
+        answer: false,
+        explain: "Feedback control takes place after an activity is done. Feedforward control acts before work begins.",
+        explainAr: "الرقابة اللاحقة بتحصل بعد انتهاء النشاط. أما اللي بتحصل قبل بداية الشغل فهي الرقابة الاستباقية."
+      },
+      {
+        text: "Direct supervision is feedforward control.",
+        answer: false,
+        explain: "Direct supervision happens while work is in progress, so it is concurrent control. Feedforward control acts before work begins.",
+        explainAr: "الإشراف المباشر بيحصل أثناء تنفيذ الشغل، فهو رقابة متزامنة. الرقابة الاستباقية بتحصل قبل بداية الشغل."
+      },
+      {
+        text: "Feedback control cannot inform managers about planning effectiveness or motivate employees.",
+        answer: false,
+        explain: "Feedback control can inform managers about the effectiveness of planning and can motivate employees.",
+        explainAr: "الرقابة اللاحقة بتفيد المدير في معرفة مدى فاعلية التخطيط، وكمان بتقدر تحفّز الموظفين. الجملة غلط."
+      },
+      {
+        text: "Organizational performance is the result of a single activity.",
+        answer: false,
+        explain: "A single activity produces performance. Organizational performance is the accumulated result of all the organization's work processes and activities.",
+        explainAr: "النشاط الواحد بيدي أداء. أما أداء المنظمة فهو المحصلة المتراكمة لكل عمليات وأنشطة المنظمة."
+      }
     ],
     essay: [
-      { text: "In a few sentences, define controlling and explain its purpose.", ar: "في كام جملة، عرّف الرقابة واشرح هدفها.", rubric: [{ en: "Defines monitoring activities against plans and correcting significant deviations", ar: "يعرّف متابعة الأنشطة حسب الخطة وتصحيح الانحرافات المهمة", points: 2 }, { en: "Links control to accomplishing organizational goals", ar: "يربط الرقابة بتحقيق أهداف المنظمة", points: 2 }], model: "Controlling is monitoring activities to make sure they are being completed as planned and correcting significant deviations. Its purpose is to help activities lead to organizational goals.", modelAr: "الرقابة هي متابعة الأنشطة للتأكد إنها بتتنفذ حسب الخطة وتصحيح الانحرافات المهمة. هدفها إن الأنشطة تساعد المنظمة تحقق أهدافها." },
-      { text: "List the three control steps in order and briefly explain each one.", ar: "رتّب خطوات الرقابة الثلاثة واشرح كل واحدة باختصار.", rubric: [{ en: "Measures actual performance", ar: "قياس الأداء الفعلي", points: 1 }, { en: "Compares results with a standard", ar: "مقارنة النتائج بالمعيار", points: 1 }, { en: "Takes action to correct deviations or inadequate standards", ar: "اتخاذ إجراء لتصحيح الانحراف أو المعيار غير المناسب", points: 2 }], model: "First, measure actual performance. Second, compare it with a standard to determine the variation. Third, take action to correct performance or revise an inadequate standard.", modelAr: "أولًا قياس الأداء الفعلي. ثانيًا مقارنته بمعيار لتحديد الانحراف. ثالثًا اتخاذ إجراء لتصحيح الأداء أو مراجعة معيار غير مناسب." },
-      { text: "Name the four methods for measuring performance and provide one example of a report-based method.", ar: "اذكر طرق قياس الأداء الأربعة وادي مثال لطريقة بتعتمد على التقارير.", rubric: [{ en: "Names personal observation and statistical reports", ar: "يذكر الملاحظة الشخصية والتقارير الإحصائية", points: 2 }, { en: "Names oral and written reports", ar: "يذكر التقارير الشفهية والمكتوبة", points: 2 }], model: "Managers can use personal observation, statistical reports, oral reports, and written reports. A weekly written sales report is one example of a report-based method.", modelAr: "المدير ممكن يستخدم الملاحظة الشخصية والتقارير الإحصائية والشفهية والمكتوبة. تقرير مبيعات أسبوعي مكتوب مثال لطريقة تعتمد على التقارير." },
-      { text: "Give examples of measures for employees, finances, and operating results.", ar: "ادي أمثلة لمقاييس تخص الموظفين والمال والنتائج التشغيلية.", rubric: [{ en: "Includes employee satisfaction, turnover, or absenteeism", ar: "يذكر رضا الموظفين أو الدوران أو الغياب", points: 2 }, { en: "Includes budgets or costs and output or sales", ar: "يذكر الميزانيات أو التكاليف والإنتاج أو المبيعات", points: 2 }], model: "Employee measures can include satisfaction, turnover, and absenteeism. Financial measures include budgets and costs. Operating results can include output and sales.", modelAr: "مقاييس الموظفين تشمل الرضا والدوران والغياب. المالية تشمل الميزانيات والتكاليف. النتائج التشغيلية ممكن تشمل الإنتاج والمبيعات." },
-      { text: "What should a manager consider when judging a variation between actual performance and a standard?", ar: "المدير يراعي إيه وهو بيقيّم الفرق بين الأداء الفعلي والمعيار؟", rubric: [{ en: "Considers the acceptable range, such as a forecast or budget", ar: "يراعي المدى المقبول زي التوقع أو الميزانية", points: 2 }, { en: "Considers the size and direction of the variation", ar: "يراعي حجم الانحراف واتجاهه", points: 2 }], model: "The manager should identify the acceptable range of variation, often based on a forecast or budget. The manager should also consider how large the variation is and whether results are above or below the standard.", modelAr: "المدير يحدد المدى المقبول للانحراف، وغالبًا بيكون مبني على توقع أو ميزانية. كمان يراعي حجم الفرق وهل النتائج أعلى ولا أقل من المعيار." },
-      { text: "Differentiate immediate corrective action from basic corrective action.", ar: "فرّق بين الإجراء التصحيحي الفوري والإجراء التصحيحي الأساسي.", rubric: [{ en: "Explains immediate action fixes the current problem at once", ar: "يوضح إن الإجراء الفوري بيصلح المشكلة الحالية بسرعة", points: 2 }, { en: "Explains basic action finds and corrects the source", ar: "يوضح إن الإجراء الأساسي بيدور على السبب وبيعالجه", points: 2 }], model: "Immediate corrective action fixes the problem at once so work can continue. Basic corrective action investigates the source of the problem and corrects that cause to reduce recurrence.", modelAr: "الإجراء الفوري بيصلح المشكلة الحالية بسرعة علشان الشغل يكمل. الإجراء الأساسي بيدور على مصدر المشكلة وبيعالجه علشان ما تتكررش." },
-      { text: "When might a manager decide to revise a standard instead of correcting current performance?", ar: "إمتى المدير ممكن يراجع المعيار بدل ما يغيّر الأداء الحالي؟", rubric: [{ en: "Recognizes standards that are unrealistic, unfair, or unachievable", ar: "يذكر إن المعيار ممكن يكون غير واقعي أو غير عادل أو مستحيل", points: 2 }, { en: "Notes goals may be reset when too high or too low", ar: "يوضح إن الهدف ممكن يتظبط لو عالي أو واطي زيادة", points: 2 }], model: "A manager may revise a standard when it is unrealistic, unfair, or impossible to achieve. Goals set too high or too low can also be reset. In that case the standard itself, rather than employee performance, may be the problem.", modelAr: "المدير ممكن يراجع المعيار لو غير واقعي أو غير عادل أو مستحيل التحقيق. كمان يقدر يظبط الأهداف لو عالية أو واطية زيادة. ساعتها المشكلة ممكن تكون في المعيار نفسه مش في أداء الموظفين." },
-      { text: "Compare feedforward, concurrent, and feedback control by timing and give an example of each.", ar: "قارن بين الرقابة الاستباقية والمتزامنة واللاحقة حسب التوقيت، وادي مثال لكل نوع.", rubric: [{ en: "Feedforward occurs before work to prevent problems, with a suitable example", ar: "الاستباقية قبل الشغل لمنع المشكلات مع مثال مناسب", points: 2 }, { en: "Concurrent occurs during work, with a suitable example", ar: "المتزامنة أثناء الشغل مع مثال مناسب", points: 1 }, { en: "Feedback occurs after work, with a suitable example", ar: "اللاحقة بعد الشغل مع مثال مناسب", points: 2 }], model: "Feedforward control acts before work to prevent anticipated problems, such as designing quality into a product. Concurrent control takes place while the work is in progress, such as direct supervision. Feedback control happens after an activity, such as analyzing a report when a period ends.", modelAr: "الاستباقية بتحصل قبل الشغل لمنع مشكلة متوقعة، زي تصميم الجودة في المنتج. المتزامنة أثناء الشغل، زي الإشراف المباشر. اللاحقة بعد النشاط، زي تحليل تقرير بعد انتهاء فترة." },
-      { text: "Explain the difference between performance and organizational performance.", ar: "اشرح الفرق بين الأداء والأداء التنظيمي.", rubric: [{ en: "Defines performance as the end result of an activity", ar: "يعرّف الأداء بنتيجة نشاط", points: 2 }, { en: "Defines organizational performance as combined results across work processes and activities", ar: "يعرّف الأداء التنظيمي بمحصلة عمليات وأنشطة المنظمة", points: 2 }], model: "Performance is the end result of an activity. Organizational performance is the accumulated end result of all the organization’s work processes and activities.", modelAr: "الأداء هو النتيجة النهائية لنشاط. الأداء التنظيمي هو المحصلة النهائية لكل عمليات وأنشطة المنظمة." },
-      { text: "A team’s output is below its target. Outline how its manager should investigate and respond.", ar: "إنتاج فريق أقل من الهدف. اكتب باختصار المدير يقيّم الموقف ويتصرف إزاي.", rubric: [{ en: "Measures and compares output against the target", ar: "يقيس الإنتاج ويقارنه بالهدف", points: 1 }, { en: "Checks acceptable variation and the size and direction of the gap", ar: "يراجع المدى المقبول وحجم الفجوة واتجاهها", points: 2 }, { en: "Chooses a suitable action: no action, correction, or standard revision", ar: "يختار إجراء مناسب: عدم التدخل أو التصحيح أو مراجعة المعيار", points: 2 }], model: "The manager should measure output and compare it with the target. They should check the acceptable range and how large the gap is. If the difference is insignificant, no action may be needed. If it is significant, the manager can correct the current problem or its cause. If the target is unrealistic, the standard may need revision.", modelAr: "المدير يقيس الإنتاج ويقارنه بالهدف، ويراجع المدى المقبول وحجم الفجوة. لو الفرق غير مهم، ممكن ما يعملش حاجة. لو مؤثر، يصلح المشكلة الحالية أو سببها. ولو الهدف غير واقعي، يراجع المعيار." }
+      {
+        text: "Define control, explain its purpose, and explain why it is important to managers.",
+        rubric: [
+          { text: "Defines control as monitoring activities, ensuring they are accomplished as planned, and correcting significant deviations.", points: 2 },
+          { text: "Explains that the purpose is to ensure activities lead to organizational goals.", points: 2 },
+          { text: "Mentions importance such as achieving goals, improving performance, using resources efficiently, or increasing commitment to plans.", points: 2 }
+        ],
+        model: "Controlling is the process of monitoring activities to ensure that they are being accomplished as planned and of correcting any significant deviations. Its purpose is to ensure that activities are completed in ways that lead to the accomplishment of organizational goals. Control matters because it helps achieve goals, improve performance, correct mistakes, ensure efficient use of resources, and increase commitment to plans.",
+        keywords: [
+          { en: "controlling", ar: "الرقابة" },
+          { en: "monitor activities", ar: "متابعة الأنشطة" },
+          { en: "significant deviations", ar: "انحرافات مهمة" },
+          { en: "organizational goals", ar: "أهداف المنظمة" },
+          { en: "correct mistakes", ar: "تصحيح الأخطاء" },
+          { en: "efficient use of resources", ar: "الاستخدام الكفء للموارد" }
+        ]
+      },
+      {
+        text: "Explain the three steps of the control process.",
+        rubric: [
+          { text: "Step 1: measuring actual performance.", points: 2 },
+          { text: "Step 2: comparing actual performance with a standard.", points: 2 },
+          { text: "Step 3: taking managerial action to correct deviations or revise inadequate standards.", points: 2 }
+        ],
+        model: "The control process has three steps. First, the manager measures actual performance. Second, the manager compares actual performance with a standard to determine the degree of variation. Third, the manager takes action to correct the deviation or, when the standard itself is inadequate, to revise the standard.",
+        keywords: [
+          { en: "control process", ar: "عملية الرقابة" },
+          { en: "measuring actual performance", ar: "قياس الأداء الفعلي" },
+          { en: "comparing with a standard", ar: "المقارنة بالمعيار" },
+          { en: "taking managerial action", ar: "اتخاذ الإجراء الإداري" },
+          { en: "deviation", ar: "الانحراف" },
+          { en: "revise the standard", ar: "تعديل المعيار" }
+        ]
+      },
+      {
+        text: "Explain how managers measure performance and what they measure.",
+        rubric: [
+          { text: "Mentions personal observation.", points: 1 },
+          { text: "Mentions statistical reports.", points: 1 },
+          { text: "Mentions oral reports.", points: 1 },
+          { text: "Mentions written reports.", points: 1 },
+          { text: "Mentions employee measures: satisfaction, turnover, and absenteeism.", points: 1 },
+          { text: "Mentions financial measures such as budgets and costs.", points: 1 },
+          { text: "Mentions output and sales.", points: 1 }
+        ],
+        model: "Managers can measure performance through personal observation, statistical reports, oral reports, and written reports. What they measure includes employee measures such as satisfaction, turnover, and absenteeism; financial measures such as budgets and costs; and output measures such as production and sales.",
+        keywords: [
+          { en: "personal observation", ar: "الملاحظة الشخصية" },
+          { en: "statistical reports", ar: "التقارير الإحصائية" },
+          { en: "oral reports", ar: "التقارير الشفهية" },
+          { en: "written reports", ar: "التقارير المكتوبة" },
+          { en: "employee satisfaction", ar: "رضا الموظفين" },
+          { en: "budgets and costs", ar: "الموازنات والتكاليف" },
+          { en: "output and sales", ar: "الإنتاج والمبيعات" }
+        ]
+      },
+      {
+        text: "Explain how a manager decides whether a variation is significant.",
+        rubric: [
+          { text: "Explains the acceptable range of variation around the standard or budget.", points: 2 },
+          { text: "Mentions the size of the variation, large or small.", points: 1 },
+          { text: "Mentions the direction of the variation, over or under the standard.", points: 2 },
+          { text: "Gives the example of plus or minus 10 percent.", points: 1 }
+        ],
+        model: "A manager determines the degree of variation between actual performance and the standard. The variation is judged against an acceptable range, such as plus or minus 10 percent from the standard or budget. Its significance also depends on its size, whether it is large or small, and its direction, whether performance is above or below the standard.",
+        keywords: [
+          { en: "variation", ar: "الانحراف" },
+          { en: "acceptable range", ar: "المدى المقبول" },
+          { en: "size of variation", ar: "حجم الانحراف" },
+          { en: "direction of variation", ar: "اتجاه الانحراف" },
+          { en: "above the standard", ar: "أعلى من المعيار" },
+          { en: "below the standard", ar: "أقل من المعيار" }
+        ]
+      },
+      {
+        text: "Explain the courses of managerial action available after comparing performance with a standard.",
+        rubric: [
+          { text: "Do nothing when the deviation is insignificant.", points: 1 },
+          { text: "Immediate corrective action fixes the problem at once.", points: 1 },
+          { text: "Basic corrective action finds and corrects the source of the problem.", points: 2 },
+          { text: "Mentions possible actions such as changing strategy, structure, compensation, training, redesigning jobs, or firing.", points: 1 },
+          { text: "Revising the standard when it is unrealistic, unfair, unachievable, too low, or too high.", points: 1 }
+        ],
+        model: "After comparing performance with the standard, a manager may do nothing if the deviation is insignificant. Otherwise, corrective action can be immediate, fixing the problem at once, or basic, locating and correcting its source. Possible actions include changing strategy, structure, compensation, training, redesigning jobs, or firing employees. If the standard is unrealistic, unfair, unachievable, too low, or too high, the manager should revise the standard instead.",
+        keywords: [
+          { en: "do nothing", ar: "عدم التصرف" },
+          { en: "immediate corrective action", ar: "إجراء تصحيحي فوري" },
+          { en: "basic corrective action", ar: "إجراء تصحيحي أساسي" },
+          { en: "source of the problem", ar: "مصدر المشكلة" },
+          { en: "revise the standard", ar: "تعديل المعيار" },
+          { en: "unrealistic standard", ar: "معيار غير واقعي" }
+        ]
+      },
+      {
+        text: "Distinguish between performance and organizational performance.",
+        rubric: [
+          { text: "Defines performance as the end result of an activity.", points: 2 },
+          { text: "Defines organizational performance as the accumulated end results of all work processes and activities.", points: 3 },
+          { text: "Makes clear that organizational performance is broader than one activity.", points: 1 }
+        ],
+        model: "Performance is the end result of an activity. Organizational performance is the accumulated end results of all the organization's work processes and activities. Organizational performance is therefore much broader than a single activity: it reflects how the whole organization is performing.",
+        keywords: [
+          { en: "performance", ar: "الأداء" },
+          { en: "end result", ar: "النتيجة النهائية" },
+          { en: "organizational performance", ar: "أداء المنظمة" },
+          { en: "accumulated results", ar: "النتائج المتراكمة" },
+          { en: "work processes", ar: "عمليات الشغل" },
+          { en: "activities", ar: "الأنشطة" }
+        ]
+      },
+      {
+        text: "Compare feedforward, concurrent, and feedback control, and give an example of each.",
+        rubric: [
+          { text: "Feedforward: prevents anticipated problems before they occur; example quality by design or ISO 9002.", points: 2 },
+          { text: "Concurrent: takes place while an activity is in progress; example direct supervision or management by walking around.", points: 2 },
+          { text: "Feedback: takes place after an activity is done.", points: 1 },
+          { text: "Gives a sensible example of feedback control, such as analyzing period reports.", points: 1 }
+        ],
+        model: "Feedforward control prevents anticipated problems before they occur; designing quality into a product or requiring suppliers to meet ISO 9002 are examples. Concurrent control takes place while an activity is in progress; direct supervision and management by walking around are examples. Feedback control takes place after an activity is done; analyzing reports after the period ends is an example.",
+        keywords: [
+          { en: "feedforward control", ar: "الرقابة الاستباقية" },
+          { en: "concurrent control", ar: "الرقابة المتزامنة" },
+          { en: "feedback control", ar: "الرقابة اللاحقة" },
+          { en: "prevent problems", ar: "منع المشاكل" },
+          { en: "direct supervision", ar: "الإشراف المباشر" },
+          { en: "after the activity", ar: "بعد انتهاء النشاط" }
+        ]
+      },
+      {
+        text: "Explain the advantages of feedback control and why effective control matters to the organization.",
+        rubric: [
+          { text: "Says feedback control informs managers about the effectiveness of planning.", points: 2 },
+          { text: "Says feedback control can motivate employees.", points: 2 },
+          { text: "Mentions achieving goals efficiently, improving performance, or making better future decisions.", points: 2 }
+        ],
+        model: "Feedback control takes place after an activity is done. It gives managers information about the effectiveness of planning and can motivate employees. Effective control matters because it helps the organization achieve its goals efficiently, improve performance continuously, and make better decisions in the future.",
+        keywords: [
+          { en: "feedback control", ar: "الرقابة اللاحقة" },
+          { en: "planning effectiveness", ar: "فاعلية التخطيط" },
+          { en: "motivate employees", ar: "تحفيز الموظفين" },
+          { en: "continuous improvement", ar: "التحسين المستمر" },
+          { en: "better decisions", ar: "قرارات أفضل" },
+          { en: "efficient goal achievement", ar: "تحقيق الأهداف بكفاءة" }
+        ]
+      },
+      {
+        text: "A sales team has a monthly target of 1,000 units. At the end of the month, it sold 820 units. Walk through the three steps of control and recommend an action.",
+        rubric: [
+          { text: "Measures actual performance: 820 units sold.", points: 1 },
+          { text: "Compares with the standard: 180 units below target, an 18 percent shortfall.", points: 2 },
+          { text: "Judges significance using the acceptable range and direction of the deviation.", points: 1 },
+          { text: "Takes action: immediate action for the symptom and basic action to find the cause.", points: 2 },
+          { text: "Considers revising the standard only if 1,000 units is unrealistic.", points: 1 }
+        ],
+        model: "First, the manager measures actual performance: 820 units were sold. Second, the manager compares this with the standard of 1,000 units: performance is 180 units, or 18 percent, below target. Because the shortfall is probably outside the acceptable range and is in the unfavorable direction, action is needed. The manager may take immediate action, such as a short sales push, and basic corrective action, such as investigating pricing, training, or market conditions. The standard should be revised only if 1,000 units is unrealistic.",
+        keywords: [
+          { en: "standard", ar: "المعيار" },
+          { en: "actual performance", ar: "الأداء الفعلي" },
+          { en: "shortfall", ar: "النقص عن المستهدف" },
+          { en: "acceptable range", ar: "المدى المقبول" },
+          { en: "immediate corrective action", ar: "إجراء تصحيحي فوري" },
+          { en: "basic corrective action", ar: "إجراء تصحيحي أساسي" },
+          { en: "revise the standard", ar: "تعديل المعيار" }
+        ]
+      },
+      {
+        text: "Describe three common mistakes a manager can make when taking control action, and explain how to avoid each one.",
+        rubric: [
+          { text: "Mistake: confusing immediate and basic corrective action; fix by treating the symptom now and investigating the cause.", points: 2 },
+          { text: "Mistake: revising a valid standard instead of correcting performance; fix by checking whether the standard is truly unrealistic, unfair, or unachievable.", points: 2 },
+          { text: "Mistake: measuring the wrong things or ignoring variation direction; fix by using relevant measures and an acceptable range.", points: 2 }
+        ],
+        model: "One mistake is confusing immediate and basic corrective action. A manager may fix the symptom and stop there; instead, the manager should fix the immediate problem and then investigate its source. A second mistake is revising a valid standard just because performance is poor. Standards should be revised only when they are unrealistic, unfair, unachievable, too low, or too high. A third mistake is measuring the wrong things or ignoring the direction of a deviation. Managers should use relevant employee, financial, and output measures, and judge both the size and direction of the variation.",
+        keywords: [
+          { en: "symptom versus source", ar: "العَرَض مقابل المصدر" },
+          { en: "valid standard", ar: "معيار سليم" },
+          { en: "unrealistic standard", ar: "معيار غير واقعي" },
+          { en: "relevant measures", ar: "مقاييس مناسبة" },
+          { en: "size and direction", ar: "الحجم والاتجاه" },
+          { en: "acceptable range", ar: "المدى المقبول" }
+        ]
+      }
     ]
   }
 ];
-
-for (const chapter of window.MANAGEMENT_QUIZ) {
-  let seed = (chapter.chapter * 2654435761) >>> 0;
-  for (let i = chapter.tf.length - 1; i > 0; i--) {
-    seed = (1664525 * seed + 1013904223) >>> 0;
-    const j = seed % (i + 1);
-    [chapter.tf[i], chapter.tf[j]] = [chapter.tf[j], chapter.tf[i]];
-  }
-}

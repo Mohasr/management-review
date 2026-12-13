@@ -1,58 +1,143 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
+﻿<!doctype html>
+<html lang="ar-EG" dir="rtl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171a22">
-  <meta name="description" content="مراجعة تفاعلية لمبادئ الإدارة: تصميم الهيكل التنظيمي والرقابة.">
-  <title>مراجعة Management</title>
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="مراجعة مبادئ الإدارة: تصميم الهيكل التنظيمي والمراقبة والرقابة. أسئلة True/False ومقالات قصيرة بالـrubric مع شرح إنجليزي ومصري.">
+  <title>مراجعة الإدارة — الفصل 11 و 18</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f4b942'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23241a06'%3EM%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
-  <div class="shell">
-    <header class="topbar">
-      <a class="brand" href="#home" aria-label="Management review home"><span class="brand-mark">M</span><span><b>Management</b><small id="brand-sub">مراجعة تفاعلية</small></span></a>
+  <div class="page-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#home" aria-label="الصفحة الرئيسية للمراجعة">
+        <span class="brand-mark">M</span>
+        <span class="brand-text"><b>Management</b><small>مراجعة الفصول</small></span>
+      </a>
       <div class="top-actions">
-        <button class="icon-button" id="prefs-button" title="الإعدادات" aria-label="الإعدادات">⚙</button>
-        <button class="icon-button" id="theme-button" title="تغيير المظهر" aria-label="تغيير المظهر">☼</button>
+        <span class="stat-pill" id="global-progress" dir="ltr" title="عدد الأسئلة اللي جاوبتها في الفصلين">0 / 84</span>
+        <button class="icon-button" id="theme-button" type="button" title="غيّر الثيم" aria-label="غيّر الثيم">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+        </button>
       </div>
-    </header>
-
-    <main id="app" tabindex="-1">
-      <section id="home-view" class="view">
-        <div class="hero">
-          <div class="hero-copy"><p class="eyebrow" id="hero-eyebrow">PRINCIPLES OF MANAGEMENT</p><h1 id="hero-title">راجعها واحدة واحدة.</h1><p id="hero-copy">اختار الشابتر، حل، وشوف النقط اللي محتاجة مراجعة.</p><div class="hero-facts"><span>50 <b id="truefalse-label">صح / غلط</b></span><i></i><span>20 <b id="shortessay-label">Short Essay</b></span></div></div>
-          <div class="hero-stamp"><span>70</span><small id="chapters-label">سؤال مراجعة</small></div>
-        </div>
-        <div class="section-heading"><div><p class="eyebrow" id="choose-label">اختار نقطة البداية</p><h2 id="chapters-title">الفصول</h2></div><span class="progress-total" id="overall-progress">0 / 0</span></div>
-        <div class="chapter-grid" id="chapter-list"></div>
-        <aside class="how-card"><span class="how-icon">✎</span><div><b id="essay-tip-title">الـEssay بيتصحح إزاي؟</b><p id="essay-tip">بـrubric واضح ونقط أساسية. علّم على الفكرة اللي كتبتها، والنتيجة بتتحسب جزئيًا. راجع النموذج بعد ما تخلص تقييمك.</p></div></aside>
-        <footer id="source-note" class="source-note">المحتوى مبني على ملفات Management المضافة للمشروع.</footer>
-      </section>
-
-      <section id="quiz-view" class="view hidden">
-        <div class="quiz-top"><button class="back-button" id="back-button">← <span id="back-label">الفصول</span></button><div class="quiz-title-wrap"><p class="eyebrow" id="quiz-kicker"></p><h1 id="quiz-title"></h1></div><button class="quiet-button" id="restart-button">↻ <span id="restart-label">إعادة</span></button></div>
-        <div class="quiz-controls"><div class="segmented" id="mode-switch"><button data-mode="tf" class="active" id="mode-tf">صح / غلط</button><button data-mode="essay" id="mode-essay">Short Essay</button></div><label class="toggle-label"><input type="checkbox" id="exam-mode"><span class="toggle"></span><span id="exam-label">وضع الامتحان</span></label></div>
-        <div class="quiz-meta"><span id="question-counter"></span><span id="score-counter"></span></div>
-        <div class="progress-track"><div id="progress-fill"></div></div>
-        <article class="question-card" id="question-card"></article>
-        <div class="question-nav"><button class="secondary-button" id="prev-button">السابق</button><button class="primary-button" id="next-button">التالي</button></div>
-        <div id="result-panel" class="result-panel hidden"></div>
-      </section>
-    </main>
-  </div>
-
-  <div class="modal-backdrop hidden" id="setup-modal" role="dialog" aria-modal="true" aria-labelledby="setup-title">
-    <div class="setup-card"><div class="setup-emblem">M</div><p class="eyebrow" id="setup-kicker">قبل ما تبدأ</p><h2 id="setup-title">ظبّط المراجعة على مزاجك</h2><p id="setup-copy">اختار لغة الواجهة والمظهر. تقدر تغيّرهم في أي وقت.</p>
-      <label class="field-label" for="language-select" id="language-label">لغة الواجهة</label><select id="language-select"><option value="arz">مصري</option><option value="ar">العربية</option><option value="en">English</option></select>
-      <label class="field-label" id="appearance-label">المظهر</label><div class="appearance-choice"><button data-theme-choice="dark" class="active" id="dark-choice">داكن</button><button data-theme-choice="light" id="light-choice">فاتح</button></div>
-      <button class="primary-button setup-start" id="setup-start">يلا نبدأ <span>←</span></button>
     </div>
-  </div>
-  <script src="questions.js"></script>
-  <script src="app.js"></script>
+  </header>
+
+  <main class="shell" id="app" tabindex="-1">
+    <section id="home-view" class="view">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span>مبادئ الإدارة · Principles of Management</p>
+          <h1>رتّب الشغل.<br><em>وقِيس</em> النتيجة.</h1>
+          <p class="lede">فصلين في مراجعة واحدة مركّزة. جاوب True / False واكتب إجابات قصيرة بالإنجليزي، قيّم نفسك بالـrubric، وافهم كل إجابة بشرح إنجليزي ومصري.</p>
+          <div class="hero-facts">
+            <span><b id="fact-tf">64</b> سؤال True / False</span>
+            <span><b id="fact-essay">20</b> مقال قصير</span>
+            <span><b id="fact-chapters">2</b> فصول</span>
+          </div>
+        </div>
+        <div class="hero-side">
+          <div class="ring" id="hero-ring" style="--p:0">
+            <div class="ring-inner"><b id="hero-percent">0%</b><small>خلصت</small></div>
+          </div>
+          <p class="ring-caption" id="hero-caption">يلا نبدأ</p>
+        </div>
+      </div>
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span>اختار الفصل</p>
+          <h2>تبدأ منين؟</h2>
+        </div>
+        <span class="progress-total" id="overall-progress">0 من 84 متجاوب</span>
+      </div>
+
+      <div class="chapter-grid" id="chapter-list"></div>
+
+      <section class="how" aria-labelledby="how-title">
+        <div class="how-intro">
+          <p class="eyebrow"><span></span>إزاي الموقع شغال؟</p>
+          <h2 id="how-title">ذاكر، اتأكد، راجع.</h2>
+          <p>وضع التدريب بيوريك الشرح أول ما تجاوب. وضع الامتحان بيخفي التغذية الراجعة لحد ما تخلّص، علشان تختبر نفسك بصدق.</p>
+        </div>
+        <div class="how-grid">
+          <article class="how-card">
+            <span class="how-number">01</span>
+            <h3>جاوب</h3>
+            <p>اختار True أو False، أو اكتب إجابة قصيرة بالإنجليزي بكلماتك. كل إجابة بتتحفظ في المتصفح.</p>
+          </article>
+          <article class="how-card">
+            <span class="how-number">02</span>
+            <h3>اتأكد</h3>
+            <p>كل سؤال True / False ليه إجابة صح وشرح إنجليزي ومصري تقدر تقراه على طول.</p>
+          </article>
+          <article class="how-card">
+            <span class="how-number">03</span>
+            <h3>راجع</h3>
+            <p>المقالات بتتقيّم بنقاط واضحة وإجابة نموذجية وقسم Keywords، والنتيجة بتجمع كل اللي فاتك.</p>
+          </article>
+        </div>
+      </section>
+
+      <footer class="source-note">
+        مبني على مادة الفصل 11 والفصل 18 (السلايدات والملخصات المصورة). المقالات بتتقيّم ذاتيًا بالـrubric، مش تصحيح آلي.
+      </footer>
+    </section>
+
+    <section id="quiz-view" class="view hidden">
+      <div class="quiz-head">
+        <button class="back-link" id="back-button" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+          كل الفصول
+        </button>
+        <div class="quiz-title">
+          <p class="eyebrow" id="quiz-kicker"></p>
+          <h1 id="quiz-title"></h1>
+        </div>
+        <button class="ghost-button" id="restart-button" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 1 1-2.6-5.9M20 4v4h-4"/></svg>
+          ابدأ من جديد
+        </button>
+      </div>
+
+      <div class="quiz-toolbar">
+        <div class="segmented" id="mode-switch" role="tablist" aria-label="نوع السؤال">
+          <button type="button" data-mode="tf" role="tab">True / False</button>
+          <button type="button" data-mode="essay" role="tab">مقال قصير</button>
+        </div>
+        <label class="switch" id="exam-switch">
+          <input type="checkbox" id="exam-mode">
+          <span class="switch-track" aria-hidden="true"></span>
+          <span>وضع الامتحان</span>
+        </label>
+      </div>
+
+      <div class="quiz-meta">
+        <span id="question-counter"></span>
+        <span id="score-counter"></span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="الأسئلة اللي اتجاوبت في القسم"><i id="progress-fill"></i></div>
+
+      <article class="question-card" id="question-card"></article>
+
+      <div class="quiz-nav">
+        <button class="secondary-button" id="prev-button" type="button">السابق →</button>
+        <span class="key-hint" id="key-hint">دوس 1 للصح أو 2 للغلط</span>
+        <button class="primary-button" id="next-button" type="button">التالي ←</button>
+      </div>
+    </section>
+
+    <section id="results-view" class="view hidden"></section>
+  </main>
+
+  <script src="questions.js?v=6"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>
