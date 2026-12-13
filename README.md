@@ -55,7 +55,7 @@ Open `index.html` directly, or serve the folder with any static server.
 
 ## Publishing
 
-This folder is the GitHub Pages build. Every push to `main` deploys it through `.github/workflows/pages.yml`, which uploads the folder root as the site artifact. When the source files in the parent folder change, copy `index.html`, `styles.css`, `app.js`, `questions.js`, and `README.md` here, then commit and push.
+This folder is the GitHub Pages build. Pages is configured to publish the `main` branch root directly, so every push automatically rebuilds the site. When the source files in the parent folder change, copy `index.html`, `styles.css`, `app.js`, `questions.js`, and `README.md` here, then commit and push.
 
 ## Note
 
