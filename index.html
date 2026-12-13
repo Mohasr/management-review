@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171a22">
+  <meta name="description" content="مراجعة تفاعلية لمبادئ الإدارة: تصميم الهيكل التنظيمي والرقابة.">
+  <title>مراجعة Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Management review home"><span class="brand-mark">M</span><span><b>Management</b><small id="brand-sub">مراجعة تفاعلية</small></span></a>
+      <div class="top-actions">
+        <button class="icon-button" id="prefs-button" title="الإعدادات" aria-label="الإعدادات">⚙</button>
+        <button class="icon-button" id="theme-button" title="تغيير المظهر" aria-label="تغيير المظهر">☼</button>
+      </div>
+    </header>
+
+    <main id="app" tabindex="-1">
+      <section id="home-view" class="view">
+        <div class="hero">
+          <div class="hero-copy"><p class="eyebrow" id="hero-eyebrow">PRINCIPLES OF MANAGEMENT</p><h1 id="hero-title">راجعها واحدة واحدة.</h1><p id="hero-copy">اختار الشابتر، حل، وشوف النقط اللي محتاجة مراجعة.</p><div class="hero-facts"><span>50 <b id="truefalse-label">صح / غلط</b></span><i></i><span>20 <b id="shortessay-label">Short Essay</b></span></div></div>
+          <div class="hero-stamp"><span>70</span><small id="chapters-label">سؤال مراجعة</small></div>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow" id="choose-label">اختار نقطة البداية</p><h2 id="chapters-title">الفصول</h2></div><span class="progress-total" id="overall-progress">0 / 0</span></div>
+        <div class="chapter-grid" id="chapter-list"></div>
+        <aside class="how-card"><span class="how-icon">✎</span><div><b id="essay-tip-title">الـEssay بيتصحح إزاي؟</b><p id="essay-tip">بـrubric واضح ونقط أساسية. علّم على الفكرة اللي كتبتها، والنتيجة بتتحسب جزئيًا. راجع النموذج بعد ما تخلص تقييمك.</p></div></aside>
+        <footer id="source-note" class="source-note">المحتوى مبني على ملفات Management المضافة للمشروع.</footer>
+      </section>
+
+      <section id="quiz-view" class="view hidden">
+        <div class="quiz-top"><button class="back-button" id="back-button">← <span id="back-label">الفصول</span></button><div class="quiz-title-wrap"><p class="eyebrow" id="quiz-kicker"></p><h1 id="quiz-title"></h1></div><button class="quiet-button" id="restart-button">↻ <span id="restart-label">إعادة</span></button></div>
+        <div class="quiz-controls"><div class="segmented" id="mode-switch"><button data-mode="tf" class="active" id="mode-tf">صح / غلط</button><button data-mode="essay" id="mode-essay">Short Essay</button></div><label class="toggle-label"><input type="checkbox" id="exam-mode"><span class="toggle"></span><span id="exam-label">وضع الامتحان</span></label></div>
+        <div class="quiz-meta"><span id="question-counter"></span><span id="score-counter"></span></div>
+        <div class="progress-track"><div id="progress-fill"></div></div>
+        <article class="question-card" id="question-card"></article>
+        <div class="question-nav"><button class="secondary-button" id="prev-button">السابق</button><button class="primary-button" id="next-button">التالي</button></div>
+        <div id="result-panel" class="result-panel hidden"></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop hidden" id="setup-modal" role="dialog" aria-modal="true" aria-labelledby="setup-title">
+    <div class="setup-card"><div class="setup-emblem">M</div><p class="eyebrow" id="setup-kicker">قبل ما تبدأ</p><h2 id="setup-title">ظبّط المراجعة على مزاجك</h2><p id="setup-copy">اختار لغة الواجهة والمظهر. تقدر تغيّرهم في أي وقت.</p>
+      <label class="field-label" for="language-select" id="language-label">لغة الواجهة</label><select id="language-select"><option value="arz">مصري</option><option value="ar">العربية</option><option value="en">English</option></select>
+      <label class="field-label" id="appearance-label">المظهر</label><div class="appearance-choice"><button data-theme-choice="dark" class="active" id="dark-choice">داكن</button><button data-theme-choice="light" id="light-choice">فاتح</button></div>
+      <button class="primary-button setup-start" id="setup-start">يلا نبدأ <span>←</span></button>
+    </div>
+  </div>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
